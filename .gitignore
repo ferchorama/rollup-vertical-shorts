@@ -1,0 +1,111 @@
+# ============================================================
+#  rollup-vertical-shorts skill
+#  Tracked on purpose: SKILL.md, scripts/*.py, remotion/src,
+#  remotion/package.json + tsconfig, and the examples/ config
+#  templates (paths in them are placeholders, not real ones).
+#  Everything below is machine-local, generated, or a backup.
+# ============================================================
+
+# ---- environment (lives in the PROJECT, never inside the skill) ----
+# setup and every script resolve <work>/.rollup-env/<skill>/; the entries
+# below are the legacy in-skill locations and generic venvs as a fallback.
+.rollup-env/
+.tools/
+venv/
+.venv/
+.venv-align/
+node_modules/
+remotion/node_modules/
+.remotion/
+remotion/.remotion/
+remotion/public/
+remotion/out/
+
+# ---- Python bytecode & caches ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.torch-cache/
+.python-version
+*.egg-info/
+
+# ---- generated project / render scratch --------------------
+# Per-clip working folders, EDLs, transcripts, QC output.
+work/
+out/
+renders/
+shots/
+qc_*.json
+contact_sheet*.png
+words_*.json
+*_words.json
+shots_pre.json
+shots.json
+edl.json
+music_analysis.json
+islands.json
+align.json
+still_*.jpg
+still_*.png
+*.concat.txt
+*.tsbuildinfo
+
+# ---- media sources and renders -----------------------------
+# The bundled sfx / music the skill ships are tracked; these rules only
+# catch session sources, renders and deliverables.
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.avi
+*.mxf
+*.mts
+*.m2ts
+*.wav
+*.m4a
+*.aac
+*.flac
+*.aif
+*.aiff
+*.mp3
+*.srt
+*.vtt
+*.ass
+
+# ---- secrets / local config --------------------------------
+.env
+.env.*
+!.env.example
+*.local.json
+
+# ---- backups, temp, logs -----------------------------------
+*.bak
+*.bak_*
+*.bak.*
+*.orig
+*.rej
+*.patch
+*.diff
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.pid
+*.log
+logs/
+
+# ---- editors & OS junk -------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini

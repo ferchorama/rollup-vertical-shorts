@@ -1,0 +1,454 @@
+{
+ "name": "c01",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "src_w": 1280,
+ "src_h": 720,
+ "src": "<work>/source.mp4",
+ "remokit_dir": "../rollup-cold-intro-remotion/scripts",
+ "kit_dir": "../rollup-cold-intro/scripts",
+ "upscale_weights": "<work>/.rollup-env/cold-intro/hf/upscale",
+ "remotion_public": "<work>/remotion/public",
+ "edl": "edl.json",
+ "faces": [
+  "shots_pre.json",
+  "shots.json"
+ ],
+ "words": "words_cap.json",
+ "music": {
+  "file": "<work>/music.wav",
+  "analysis": "music_analysis.json",
+  "key": "SIGNAL - build 08 Dispatch.wav",
+  "hit": 35.736,
+  "ring_s": 1.25,
+  "jumps": 1,
+  "enabled": false
+ },
+ "scales": [
+  1.15,
+  1.0
+ ],
+ "face_y_frac": 0.31,
+ "recenter_over": 0.28,
+ "split_over_s": 4.2,
+ "transition_frames": 14,
+ "end_clear_frames": 14,
+ "safe": {
+  "center_x": 510,
+  "maxw": 820,
+  "caption_bottom": 1420,
+  "tag_offset_y": 808
+ },
+ "caption_size_anton": 100,
+ "caption_size_playfair": 64,
+ "colour_index": {
+  "guest": 2,
+  "hostR": 0,
+  "hostL": 1
+ },
+ "gold": [
+  "100x",
+  "collapsed",
+  "$1",
+  "million",
+  "$10,000",
+  "10K",
+  "AI-generated",
+  "democratic",
+  "upper",
+  "hand",
+  "mass",
+  "scan"
+ ],
+ "page_max_words": 3,
+ "page_max_rows": 2,
+ "mix": {
+  "voice_lufs": -16,
+  "bed_lufs": -27,
+  "end_lift_db": 5,
+  "sc_threshold": 0.05,
+  "sc_ratio": 3
+ },
+ "qc_safe": {
+  "top": 220,
+  "bottom": 480,
+  "left": 60,
+  "right": 120
+ },
+ "qc_style_frame_s": 1.85,
+ "grain": 0.03,
+ "intensity": 1.0,
+ "tags": [
+  {
+   "piece": 0,
+   "until_piece": 1,
+   "name": "MUSTAFA AL-BASSAM",
+   "role": "CO-FOUNDER, CELESTIA LABS"
+  }
+ ],
+ "cards": [
+  {
+   "piece": 19,
+   "at": "10K",
+   "lead": -0.15,
+   "until_piece": 20,
+   "top": 880,
+   "size": 96,
+   "accent": "#FF7A2F",
+   "label": "CELESTIA · TOP BUG BOUNTY PRIZE",
+   "value": "10K",
+   "note": "BECAUSE IT'S SO EASY",
+   "evidence": [
+    "the top prize for a bug bounty program only 10k",
+    "because it's so easy"
+   ]
+  },
+  {
+   "piece": 30,
+   "at": "if",
+   "lead": -0.1,
+   "until_piece": 30,
+   "top": 880,
+   "size": 84,
+   "accent": "#A07CFF",
+   "label": "WHO GETS THE UPPER HAND",
+   "value": "DEFENDERS",
+   "note": "IF THEY USE IT PROPERLY",
+   "evidence": [
+    "if the defenders are using it properly",
+    "the defenders will actually have the upper hand"
+   ]
+  }
+ ],
+ "mg_band_top": 880,
+ "mg_band_h": 200,
+ "mgs": [
+  {
+   "type": "bug",
+   "piece": 2,
+   "at": "bug",
+   "lead": -0.3,
+   "until_piece": 2,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "CELESTIA",
+   "sub": "CRITICAL VULNERABILITIES",
+   "text": {
+    "big": "BUG BOUNTY"
+   },
+   "beats": {
+    "lock": [
+     2,
+     "bug"
+    ],
+    "pay": [
+     2,
+     "pay"
+    ]
+   },
+   "evidence": [
+    "we have a bug bounty program where we pay people if they find critical vulnerabilities in celestia"
+   ],
+   "hold": -0.1
+  },
+  {
+   "type": "trophy",
+   "piece": 3,
+   "at": "Just",
+   "lead": 0.0,
+   "until_piece": 4,
+   "hold": -0.12,
+   "accent": "#2EE6FF",
+   "alt": "#F2B53A",
+   "label": "JUST A YEAR AGO",
+   "sub": "IF YOU FOUND A VULNERABILITY",
+   "text": {
+    "big": "THE TOP PRIZE"
+   },
+   "beats": {
+    "top": [
+     4,
+     "top"
+    ],
+    "vuln": [
+     4,
+     "vulnerability"
+    ]
+   },
+   "evidence": [
+    "just a year ago",
+    "the top prize",
+    "if you found like a vulnerability in celestia"
+   ]
+  },
+  {
+   "type": "network",
+   "piece": 5,
+   "at": "shut",
+   "lead": -0.1,
+   "until_piece": 5,
+   "accent": "#2EE6FF",
+   "alt": "#F2B53A",
+   "label": "",
+   "text": {
+    "a": "SHUT DOWN",
+    "b": "STEAL FUNDS"
+   },
+   "beats": {
+    "shut": [
+     5,
+     "shut"
+    ],
+    "steal": [
+     5,
+     "steal"
+    ]
+   },
+   "evidence": [
+    "shut down a network or steal funds"
+   ]
+  },
+  {
+   "type": "odometer",
+   "piece": 6,
+   "at": "$1",
+   "lead": -0.25,
+   "until_piece": 7,
+   "hold": -0.05,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "CELESTIA · TOP BUG BOUNTY PRIZE",
+   "text": {
+    "from": "$1,000,000",
+    "to": "$10,000",
+    "note": "A YEAR AGO",
+    "toNote": "NOW"
+   },
+   "beats": {
+    "swap": [
+     7,
+     "$10,000"
+    ]
+   },
+   "evidence": [
+    "just a year ago",
+    "the top prize",
+    "$1 million prize",
+    "now it's only a $10,000 prize"
+   ]
+  },
+  {
+   "type": "flood",
+   "piece": 8,
+   "at": "We",
+   "lead": 0.0,
+   "until_piece": 8,
+   "hold": 0.0,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "INUNDATED WITH",
+   "text": {
+    "big": "AI-GENERATED",
+    "card1": "AI-GENERATED",
+    "card2": "VULNERABILITY"
+   },
+   "beats": {},
+   "evidence": [
+    "we were inundated with so many ai-generated vulnerabilities"
+   ]
+  },
+  {
+   "type": "collapse",
+   "piece": 9,
+   "at": "The",
+   "lead": 0.0,
+   "until_piece": 11,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "COST OF FINDING",
+   "text": {
+    "big": "COLLAPSED",
+    "size": "64",
+    "before": "BEFORE",
+    "after": "WITH AI"
+   },
+   "beats": {
+    "collapse": [
+     10,
+     "collapsed"
+    ]
+   },
+   "evidence": [
+    "the cost of finding vulnerability has collapsed using ai"
+   ]
+  },
+  {
+   "type": "code",
+   "piece": 13,
+   "at": "was",
+   "lead": -0.15,
+   "until_piece": 14,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "THE BOTTLENECK WAS",
+   "text": {
+    "big": "HUMAN LABOR"
+   },
+   "beats": {
+    "big": [
+     13,
+     "human"
+    ]
+   },
+   "evidence": [
+    "previously the bottleneck was human labor",
+    "people sitting down reading the code to find vulnerabilities"
+   ]
+  },
+  {
+   "type": "count",
+   "piece": 15,
+   "at": "cost",
+   "lead": -0.25,
+   "until_piece": 16,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "COST OF FINDING VULNERABILITIES",
+   "sub": "COLLAPSED",
+   "beats": {
+    "hit": [
+     15,
+     "100x"
+    ]
+   },
+   "evidence": [
+    "the cost of that has collapsed 100x",
+    "the cost of finding vulnerability"
+   ],
+   "hold": -0.1
+  },
+  {
+   "type": "shield",
+   "piece": 23,
+   "at": "helpful",
+   "lead": -0.1,
+   "until_piece": 24,
+   "accent": "#2EE6FF",
+   "alt": "#2EE6FF",
+   "label": "HELPFUL FOR THE DEFENDERS",
+   "text": {
+    "big": "HARDEN\nYOUR SYSTEMS"
+   },
+   "beats": {
+    "lock": [
+     24,
+     "harden"
+    ]
+   },
+   "evidence": [
+    "that's helpful for the defenders too",
+    "then you can harden your systems"
+   ]
+  },
+  {
+   "type": "access",
+   "piece": 28,
+   "at": "quite",
+   "lead": -0.2,
+   "until_piece": 28,
+   "accent": "#A07CFF",
+   "alt": "#FF7A2F",
+   "label": "AI MODELS ARE",
+   "text": {
+    "big": "DEMOCRATIC",
+    "left": "ATTACKERS",
+    "right": "DEFENDERS"
+   },
+   "beats": {
+    "big": [
+     28,
+     "democratic"
+    ],
+    "both": [
+     28,
+     "attackers"
+    ]
+   },
+   "evidence": [
+    "the ai models are actually",
+    "quite democratic",
+    "attackers and defenders have access to them"
+   ]
+  },
+  {
+   "type": "radar",
+   "piece": 31,
+   "at": "They",
+   "lead": -0.1,
+   "until_piece": 32,
+   "accent": "#2EE6FF",
+   "alt": "#2EE6FF",
+   "label": "THEY CAN JUST",
+   "text": {
+    "big": "MASS SCAN",
+    "big2": "VULNERABILITIES",
+    "size": "52"
+   },
+   "beats": {
+    "find": [
+     32,
+     "find"
+    ]
+   },
+   "evidence": [
+    "they can just mass scan",
+    "they can easily find vulnerabilities in their systems"
+   ]
+  }
+ ],
+ "scales_by_who": {
+  "hostR": [
+   1.3,
+   1.15
+  ]
+ },
+ "max_beat_err_s": 0.12,
+ "sfx": {
+  "dir": "sfx",
+  "timing": "sfx/whoosh_timing.json",
+  "pools": {
+   "enter": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ],
+   "exit": [
+    "whoosh-jump",
+    "whoosh-clean"
+   ],
+   "cut": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ]
+  },
+  "gain": {
+   "enter": 0.34,
+   "exit": 0.28,
+   "cut": 0.32
+  },
+  "max_uses": 4,
+  "under_voice_db": 6,
+  "wipe_frames": 7,
+  "events": [
+   "cutaway_in",
+   "transition"
+  ],
+  "source": "<work>/sfx"
+ },
+ "mg_chin_margin": 56,
+ "mg_band_min_h": 170,
+ "end_tail_s": 0.8,
+ "transition_only_return_to_guest": true,
+ "max_transitions": 1,
+ "cutaway_wipe": false
+}

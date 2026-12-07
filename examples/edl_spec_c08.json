@@ -1,0 +1,217 @@
+{
+ "clip": "c08_grok_went_online",
+ "rule": "doc Clip 8; source 35:22-37:09; LEFT host asks (mouth check 2118-2120), only its last line kept; product name CTC-checked at every mention: 'Grok'/'GrokBot' beat Claude bot / Clawdbot / OpenClaw by 7-30 nats; 'only released two months ago' lines skipped (unverifiable); ends on the containment payoff; stammer scan: 'then if one g-got owned, it would' (7 bursts) dropped",
+ "pieces": [
+  {
+   "who": "hostL",
+   "in": 2117.88,
+   "out": 2120.8,
+   "text": "How would you defend against this potential exploit?",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 2122.2,
+   "out": 2123.15,
+   "text": "Just to give an anecdote,"
+  },
+  {
+   "who": "guest",
+   "in": 2125.68,
+   "out": 2126.9,
+   "text": "I was using Grok the other day.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 2129.86,
+   "out": 2131.24,
+   "text": "I don't know if you know how GrokBot works,"
+  },
+  {
+   "who": "guest",
+   "in": 2132.08,
+   "out": 2133.9,
+   "text": "all your bots share the same computer.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 2138.2,
+   "out": 2139.69,
+   "text": "Your GrokBot is connected to"
+  },
+  {
+   "who": "guest",
+   "in": 2140.6,
+   "out": 2143.48,
+   "text": "connectors like your email and stuff like that, but they also have a computer.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 2146.15,
+   "out": 2147.33,
+   "text": "It was basically installing stuff"
+  },
+  {
+   "who": "guest",
+   "in": 2148.94,
+   "out": 2149.46,
+   "text": "on the computer"
+  },
+  {
+   "who": "guest",
+   "in": 2150.02,
+   "out": 2151.2,
+   "text": "that has access to all my emails,"
+  },
+  {
+   "who": "guest",
+   "in": 2152.53,
+   "out": 2153.74,
+   "text": "I find that extremely scary,"
+  },
+  {
+   "who": "guest",
+   "in": 2154.02,
+   "out": 2155.28,
+   "text": "because at some point"
+  },
+  {
+   "who": "guest",
+   "in": 2155.62,
+   "out": 2157.98,
+   "text": "it was trying to install, like, some Python package or some"
+  },
+  {
+   "who": "guest",
+   "in": 2158.68,
+   "out": 2159.4,
+   "text": "Debian package,"
+  },
+  {
+   "who": "guest",
+   "in": 2159.82,
+   "out": 2161.62,
+   "text": "and it couldn't install it from official source,"
+  },
+  {
+   "who": "guest",
+   "in": 2162.05,
+   "out": 2164.96,
+   "text": "so it had to go online, and so, by itself, it went online",
+   "scale": 1.15
+  },
+  {
+   "who": "guest",
+   "in": 2165.55,
+   "out": 2167.06,
+   "text": "and tried to install it from different source.",
+   "scale": 1.0
+  },
+  {
+   "who": "guest",
+   "in": 2167.07,
+   "out": 2168.1,
+   "text": "I was like, what the hell are you doing?",
+   "pad": 0.1,
+   "scale": 1.15
+  },
+  {
+   "who": "guest",
+   "in": 2169.5,
+   "out": 2170.9,
+   "text": "How do you know this is legit?",
+   "pad": 0.12,
+   "scale": 1.0
+  },
+  {
+   "who": "guest",
+   "in": 2171.55,
+   "out": 2174.0,
+   "text": "And so that's something that is terrifying.",
+   "pad": 0.2,
+   "scale": 1.3
+  },
+  {
+   "who": "guest",
+   "in": 2179.87,
+   "out": 2181.93,
+   "text": "I think we're all making this up as we go along at this point.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 2186.3,
+   "out": 2188.2,
+   "text": "I think there's, like, several layers of defense here"
+  },
+  {
+   "who": "guest",
+   "in": 2188.3,
+   "out": 2188.88,
+   "text": "to try to"
+  },
+  {
+   "who": "guest",
+   "in": 2189.7,
+   "out": 2190.66,
+   "text": "make those systems"
+  },
+  {
+   "who": "guest",
+   "in": 2192.08,
+   "out": 2194.12,
+   "text": "like, contain the amount of damage that these systems can do.",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 2194.74,
+   "out": 2198.4,
+   "text": "Obviously one side of it is alignment, like, to actually make those models aligned,",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 2206.4,
+   "out": 2210.32,
+   "text": "and I think the other part of it is just really good compartmental- ization and access controls.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 2210.98,
+   "out": 2214.38,
+   "text": "Like, I don't like the fact that, for example, like, in GrokBot all the bots share the same computer."
+  },
+  {
+   "who": "guest",
+   "in": 2214.9,
+   "out": 2215.98,
+   "text": "If one bot gets owned,"
+  },
+  {
+   "who": "guest",
+   "in": 2216.98,
+   "out": 2218.22,
+   "text": "all the other bots get owned.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 2219.98,
+   "out": 2221.74,
+   "text": "If those bots all had their own different computer,",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 2228.1,
+   "out": 2229.06,
+   "text": "the damage will be contained.",
+   "role": "payoff"
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "name": "c05",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "src_w": 1280,
+ "src_h": 720,
+ "src": "<work>/source.mp4",
+ "remokit_dir": "../rollup-cold-intro-remotion/scripts",
+ "kit_dir": "../rollup-cold-intro/scripts",
+ "upscale_weights": "<work>/.rollup-env/cold-intro/hf/upscale",
+ "remotion_public": "<work>/remotion/public",
+ "edl": "edl.json",
+ "faces": [
+  "shots.json"
+ ],
+ "words": "words_cap.json",
+ "music": {
+  "file": "<work>/music.wav",
+  "analysis": "../c01/music_analysis.json",
+  "key": "SIGNAL - build 08 Dispatch.wav",
+  "hit": 35.736,
+  "ring_s": 1.25,
+  "jumps": 1,
+  "enabled": false
+ },
+ "scales": [
+  1.15,
+  1.0
+ ],
+ "face_y_frac": 0.31,
+ "recenter_over": 0.28,
+ "split_over_s": 4.2,
+ "transition_frames": 8,
+ "end_clear_frames": 14,
+ "safe": {
+  "center_x": 510,
+  "maxw": 820,
+  "caption_bottom": 1420,
+  "tag_offset_y": 808
+ },
+ "caption_size_anton": 100,
+ "caption_size_playfair": 64,
+ "colour_index": {
+  "guest": 2,
+  "hostR": 0,
+  "hostL": 1,
+  "host": 1
+ },
+ "gold": [
+  "Fibre",
+  "terabits",
+  "gigabytes",
+  "100x",
+  "modular",
+  "consensus",
+  "data",
+  "Celestia",
+  "agent",
+  "economy",
+  "API",
+  "Solana",
+  "consensus",
+  "re-execute",
+  "hundred",
+  "validators",
+  "one",
+  "server",
+  "verifiable",
+  "scalable",
+  "mathematical"
+ ],
+ "page_max_words": 3,
+ "page_max_rows": 2,
+ "mix": {
+  "voice_lufs": -16,
+  "bed_lufs": -27,
+  "end_lift_db": 5,
+  "sc_threshold": 0.05,
+  "sc_ratio": 3
+ },
+ "qc_safe": {
+  "top": 220,
+  "bottom": 480,
+  "left": 60,
+  "right": 120
+ },
+ "qc_style_frame_s": 1.85,
+ "grain": 0.03,
+ "intensity": 1.0,
+ "tags": [
+  {
+   "piece": 0,
+   "until_piece": 1,
+   "name": "MUSTAFA AL-BASSAM",
+   "role": "CO-FOUNDER, CELESTIA LABS"
+  }
+ ],
+ "cards": [],
+ "mg_band_top": 880,
+ "mg_band_h": 200,
+ "mgs": [
+  {
+   "type": "pipe",
+   "piece": 2,
+   "at": "Fibre",
+   "lead": -0.1,
+   "until_piece": 5,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "BLOCK SPACE THROUGHPUT",
+   "text": {
+    "big": "Tb/s",
+    "unit": "OF BLOCK SPACE"
+   },
+   "beats": {
+    "fibre": [
+     2,
+     "Fibre"
+    ],
+    "tb": [
+     5,
+     "terabits"
+    ]
+   },
+   "evidence": [
+    "fibre is a block space product",
+    "three terabits per second of block space"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "tbars",
+   "piece": 6,
+   "at": "the",
+   "lead": -0.05,
+   "until_piece": 8,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "THE NEXT COMPETITIVE PRODUCT",
+   "text": {
+    "a": "FIBRE",
+    "b": "NEXT BEST"
+   },
+   "beats": {
+    "next": [
+     6,
+     "next"
+    ],
+    "gb": [
+     7,
+     "gigabytes"
+    ],
+    "x": [
+     8,
+     "100x"
+    ]
+   },
+   "evidence": [
+    "the next competitive block space product is only capable of",
+    "gigabytes per second",
+    "a 100x leap"
+   ]
+  },
+  {
+   "type": "stack",
+   "piece": 9,
+   "at": "and",
+   "lead": -0.1,
+   "until_piece": 11,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "WHAT FIBRE DOES",
+   "text": {
+    "d": "PUBLICATION + AVAILABILITY"
+   },
+   "beats": {
+    "mod": [
+     9,
+     "modular"
+    ],
+    "cons": [
+     10,
+     "consensus"
+    ],
+    "data": [
+     11,
+     "data"
+    ]
+   },
+   "evidence": [
+    "the fact that it s modular",
+    "does not do consensus",
+    "it only does data publication or data availability"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "gauge",
+   "piece": 12,
+   "at": "Right",
+   "lead": -0.1,
+   "until_piece": 14,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "THROUGHPUT, PER MUSTAFA",
+   "text": {
+    "big": "CELESTIA"
+   },
+   "beats": {
+    "only": [
+     13,
+     "only"
+    ],
+    "x": [
+     14,
+     "100x"
+    ]
+   },
+   "evidence": [
+    "celestia is",
+    "the only organization that has a product",
+    "that can do 100x throughput than anything else can"
+   ]
+  },
+  {
+   "type": "economy",
+   "piece": 15,
+   "at": "And",
+   "lead": -0.1,
+   "until_piece": 17,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "THE AGENT ECONOMY",
+   "text": {
+    "p": "PAGE",
+    "a": "API",
+    "tx": "1 CALL = 1 TX"
+   },
+   "beats": {
+    "agent": [
+     16,
+     "agent"
+    ],
+    "every": [
+     16,
+     "every"
+    ],
+    "page": [
+     17,
+     "page"
+    ],
+    "api": [
+     17,
+     "API"
+    ]
+   },
+   "evidence": [
+    "this agent economy",
+    "transactions for every single",
+    "page call or api call"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "monolith",
+   "piece": 18,
+   "at": "It",
+   "lead": -0.1,
+   "until_piece": 18,
+   "hold": 0.0,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "THE ARCHITECTURE",
+   "text": {
+    "big": "MODULAR",
+    "old": "MONOLITH"
+   },
+   "beats": {
+    "mod": [
+     18,
+     "modular"
+    ]
+   },
+   "evidence": [
+    "it has to be modular"
+   ]
+  },
+  {
+   "type": "reexec",
+   "piece": 21,
+   "at": "if",
+   "lead": -0.1,
+   "until_piece": 24,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "A MONOLITHIC CHAIN",
+   "text": {
+    "v": "EVERY VALIDATOR RE-RUNS IT"
+   },
+   "beats": {
+    "node": [
+     21,
+     "node"
+    ],
+    "tx": [
+     21,
+     "transaction"
+    ],
+    "lim": [
+     22,
+     "limiting"
+    ],
+    "hun": [
+     23,
+     "hundred"
+    ],
+    "val": [
+     24,
+     "validators"
+    ]
+   },
+   "evidence": [
+    "every single consensus node has to process every transaction",
+    "inherently limiting the throughput",
+    "re-execute the same transaction a hundred times",
+    "depending on how many validators there are"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "oneserver",
+   "piece": 26,
+   "at": "the",
+   "lead": -0.1,
+   "until_piece": 26,
+   "hold": -0.15,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "THE MODULAR ALTERNATIVE",
+   "text": {
+    "big": "VERIFIABLE"
+   },
+   "beats": {
+    "one": [
+     26,
+     "one"
+    ],
+    "ver": [
+     26,
+     "verifiable"
+    ]
+   },
+   "evidence": [
+    "the execution environment is just like one server that s verifiable"
+   ]
+  },
+  {
+   "type": "scale",
+   "piece": 27,
+   "at": "one",
+   "lead": -0.1,
+   "until_piece": 28,
+   "hold": 0.0,
+   "accent": "#A879FF",
+   "alt": "#FFFFFF",
+   "label": "",
+   "text": {
+    "a": "1 SERVER",
+    "b": "100 SERVERS"
+   },
+   "beats": {
+    "one": [
+     27,
+     "one"
+    ],
+    "scal": [
+     27,
+     "scalable"
+    ],
+    "hun": [
+     28,
+     "hundred"
+    ]
+   },
+   "evidence": [
+    "one server is always going to be more scalable",
+    "scalable",
+    "across a hundred different servers"
+   ],
+   "bg": "ink"
+  }
+ ],
+ "scales_by_who": {
+  "hostR": [
+   1.3,
+   1.15
+  ],
+  "hostL": [
+   1.3,
+   1.15
+  ]
+ },
+ "max_beat_err_s": 0.12,
+ "sfx": {
+  "dir": "sfx",
+  "timing": "sfx/whoosh_timing.json",
+  "pools": {
+   "enter": [
+    "whoosh-jump",
+    "whoosh-clean"
+   ],
+   "exit": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ],
+   "cut": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ]
+  },
+  "gain": {
+   "enter": 0.34,
+   "exit": 0.28,
+   "cut": 0.32
+  },
+  "max_uses": 4,
+  "under_voice_db": 6,
+  "wipe_frames": 7,
+  "events": [
+   "cutaway_in",
+   "transition"
+  ],
+  "source": "<work>/sfx"
+ },
+ "mg_chin_margin": 56,
+ "mg_band_min_h": 170,
+ "end_tail_s": 0.8,
+ "transition_only_return_to_guest": true,
+ "max_transitions": 0,
+ "cutaway_wipe": false,
+ "cutaway_types": [
+  "pipe",
+  "stack",
+  "economy",
+  "reexec",
+  "scale"
+ ]
+}

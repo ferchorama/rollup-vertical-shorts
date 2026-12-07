@@ -1,0 +1,324 @@
+{
+ "name": "c06",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "src_w": 1280,
+ "src_h": 720,
+ "src": "<work>/source.mp4",
+ "remokit_dir": "../rollup-cold-intro-remotion/scripts",
+ "kit_dir": "../rollup-cold-intro/scripts",
+ "upscale_weights": "<work>/.rollup-env/cold-intro/hf/upscale",
+ "remotion_public": "<work>/remotion/public",
+ "edl": "edl.json",
+ "faces": [
+  "shots.json"
+ ],
+ "words": "words_cap.json",
+ "music": {
+  "file": "<work>/music.wav",
+  "analysis": "../c01/music_analysis.json",
+  "key": "SIGNAL - build 08 Dispatch.wav",
+  "hit": 35.736,
+  "ring_s": 1.25,
+  "jumps": 1,
+  "enabled": false
+ },
+ "scales": [
+  1.15,
+  1.0
+ ],
+ "face_y_frac": 0.31,
+ "recenter_over": 0.28,
+ "split_over_s": 4.2,
+ "transition_frames": 8,
+ "end_clear_frames": 14,
+ "safe": {
+  "center_x": 510,
+  "maxw": 820,
+  "caption_bottom": 1420,
+  "tag_offset_y": 808
+ },
+ "caption_size_anton": 100,
+ "caption_size_playfair": 64,
+ "colour_index": {
+  "guest": 2,
+  "hostR": 0,
+  "hostL": 1,
+  "host": 1
+ },
+ "gold": [
+  "agents",
+  "humans",
+  "disillusioned",
+  "values",
+  "corporations",
+  "middlemen",
+  "corrupt",
+  "AI",
+  "proto-AGI",
+  "AGI",
+  "amalgamation",
+  "power",
+  "misaligned",
+  "societies",
+  "trust",
+  "aligned"
+ ],
+ "page_max_words": 3,
+ "page_max_rows": 2,
+ "mix": {
+  "voice_lufs": -16,
+  "bed_lufs": -27,
+  "end_lift_db": 5,
+  "sc_threshold": 0.05,
+  "sc_ratio": 3
+ },
+ "qc_safe": {
+  "top": 220,
+  "bottom": 480,
+  "left": 60,
+  "right": 120
+ },
+ "qc_style_frame_s": 1.85,
+ "grain": 0.03,
+ "intensity": 1.0,
+ "tags": [
+  {
+   "piece": 4,
+   "until_piece": 5,
+   "name": "MUSTAFA AL-BASSAM",
+   "role": "CO-FOUNDER, CELESTIA LABS"
+  }
+ ],
+ "cards": [],
+ "mg_band_top": 880,
+ "mg_band_h": 200,
+ "mgs": [
+  {
+   "type": "diverge",
+   "piece": 0,
+   "at": "humans",
+   "lead": -0.05,
+   "until_piece": 0,
+   "hold": -0.15,
+   "accent": "#FF8A3D",
+   "alt": "#FFFFFF",
+   "label": "TWO DIRECTIONS",
+   "text": {},
+   "beats": {
+    "agents": [
+     0,
+     "humans"
+    ],
+    "humans": [
+     0,
+     "social"
+    ]
+   },
+   "evidence": [
+    "agents are moving in one direction",
+    "humans and social consensus is moving in another"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "middlemen",
+   "piece": 9,
+   "at": "corporations",
+   "lead": -0.1,
+   "until_piece": 10,
+   "hold": -0.15,
+   "accent": "#FF8A3D",
+   "alt": "#FFFFFF",
+   "label": "WHAT BLOCKCHAINS WERE FOR",
+   "text": {},
+   "beats": {
+    "corp": [
+     9,
+     "corporations"
+    ],
+    "rid": [
+     10,
+     "rid"
+    ],
+    "corrupt": [
+     11,
+     "corrupt"
+    ]
+   },
+   "evidence": [
+    "trust corporations",
+    "get rid of the middlemen"
+   ],
+   "cx": 540,
+   "late_beats_ok": [
+    "corrupt"
+   ]
+  },
+  {
+   "type": "proto",
+   "piece": 15,
+   "at": "They're",
+   "lead": -0.1,
+   "until_piece": 17,
+   "hold": -0.1,
+   "accent": "#FF8A3D",
+   "alt": "#FFFFFF",
+   "label": "A CORPORATION IS",
+   "text": {
+    "big": "PROTO-AGI"
+   },
+   "beats": {
+    "corp": [
+     15,
+     "They're"
+    ],
+    "proto": [
+     15,
+     "like"
+    ],
+    "early": [
+     15,
+     "early"
+    ],
+    "amal": [
+     16,
+     "amalgamation"
+    ]
+   },
+   "evidence": [
+    "an early version of agi",
+    "amalgamation",
+    "of human intelligence"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "misalign",
+   "piece": 19,
+   "at": "And",
+   "lead": -0.1,
+   "until_piece": 19,
+   "hold": -0.15,
+   "accent": "#FF8A3D",
+   "alt": "#FFFFFF",
+   "label": "HUMAN INTERESTS VS THE CORPORATION",
+   "text": {},
+   "beats": {
+    "mis": [
+     19,
+     "misaligned"
+    ]
+   },
+   "evidence": [
+    "corporations can become misaligned with human"
+   ],
+   "cx": 540
+  },
+  {
+   "type": "ledger",
+   "piece": 22,
+   "at": "economic",
+   "lead": -0.1,
+   "until_piece": 23,
+   "hold": -1.21,
+   "accent": "#FF8A3D",
+   "alt": "#FFFFFF",
+   "label": "THE ORIGINAL PURPOSE",
+   "text": {
+    "big": "CAN'T TRUST CORPORATIONS"
+   },
+   "beats": {
+    "row": [
+     22,
+     "economic"
+    ],
+    "corp": [
+     22,
+     "corporations"
+    ]
+   },
+   "evidence": [
+    "economic systems in a world where we can t trust corporations"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "swap",
+   "piece": 25,
+   "at": "in",
+   "lead": -0.1,
+   "until_piece": 25,
+   "hold": 0.4,
+   "accent": "#FF8A3D",
+   "alt": "#FFFFFF",
+   "label": "NOW THE QUESTION IS EVOLVING",
+   "text": {},
+   "beats": {
+    "ai": [
+     25,
+     "trust"
+    ]
+   },
+   "evidence": [
+    "in a world where we can t trust ai to be aligned"
+   ],
+   "bg": "ink"
+  }
+ ],
+ "scales_by_who": {
+  "hostR": [
+   1.3,
+   1.15
+  ],
+  "hostL": [
+   1.3,
+   1.15
+  ]
+ },
+ "max_beat_err_s": 0.12,
+ "sfx": {
+  "dir": "sfx",
+  "timing": "sfx/whoosh_timing.json",
+  "pools": {
+   "enter": [
+    "whoosh-jump",
+    "whoosh-clean"
+   ],
+   "exit": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ],
+   "cut": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ]
+  },
+  "gain": {
+   "enter": 0.34,
+   "exit": 0.28,
+   "cut": 0.32
+  },
+  "max_uses": 4,
+  "under_voice_db": 6,
+  "wipe_frames": 7,
+  "events": [
+   "cutaway_in",
+   "transition"
+  ],
+  "source": "<work>/sfx"
+ },
+ "mg_chin_margin": 56,
+ "mg_band_min_h": 170,
+ "end_tail_s": 0.8,
+ "transition_only_return_to_guest": true,
+ "max_transitions": 0,
+ "cutaway_wipe": false,
+ "cutaway_types": [
+  "diverge",
+  "proto",
+  "ledger",
+  "swap"
+ ]
+}

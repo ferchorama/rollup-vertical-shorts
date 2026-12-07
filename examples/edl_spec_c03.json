@@ -1,0 +1,180 @@
+{
+ "clip": "c03_who_holds_the_keys",
+ "rule": "doc Clip 3; source 20:39-22:37; cuts in island gaps (islands.json); in-island cuts on MMS_FA spans; host question opens (no flash-forward); ends before the host question that leads into Clip 4 (22:37)",
+ "pieces": [
+  {
+   "who": "hostR",
+   "in": 1239.125,
+   "out": 1246.8,
+   "text": "The attackers are, like, dominating, they're taking the Western Front. And the defenders are in their trenches with their hands over their head, praying.",
+   "pad": 0.12
+  },
+  {
+   "who": "hostR",
+   "in": 1246.85,
+   "out": 1249.82,
+   "text": "When can the defenders stand up and actually fight back?",
+   "pad": 0.2
+  },
+  {
+   "who": "guest",
+   "in": 1260.82,
+   "out": 1261.93,
+   "text": "Right now defenders"
+  },
+  {
+   "who": "guest",
+   "in": 1262.61,
+   "out": 1267.06,
+   "text": "have that advantage, and that's basically because the frontier labs,"
+  },
+  {
+   "who": "guest",
+   "in": 1267.07,
+   "out": 1268.48,
+   "text": "Anthropic and OpenAI,"
+  },
+  {
+   "who": "guest",
+   "in": 1269.02,
+   "out": 1273.27,
+   "text": "have limited access to the top tier cyber models to the defenders.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 1274.75,
+   "out": 1276.64,
+   "text": "You saw this with Mythos."
+  },
+  {
+   "who": "guest",
+   "in": 1276.71,
+   "out": 1279.18,
+   "text": "If you want access to Mythos, you have to apply for it.",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 1279.67,
+   "out": 1283.62,
+   "text": "Celestia Labs has only recently got access to Mythos, so now we can use it to scan for vulnerabilities."
+  },
+  {
+   "who": "guest",
+   "in": 1283.72,
+   "out": 1284.12,
+   "text": "Oh, really?",
+   "pad": 0.15,
+   "voice": "host"
+  },
+  {
+   "who": "guest",
+   "in": 1285.83,
+   "out": 1287.41,
+   "text": "But that won't be the case for long,"
+  },
+  {
+   "who": "guest",
+   "in": 1287.48,
+   "out": 1288.91,
+   "text": "because like the open source models,"
+  },
+  {
+   "who": "guest",
+   "in": 1289.75,
+   "out": 1291.51,
+   "text": "there's what's called these abliterated models"
+  },
+  {
+   "who": "guest",
+   "in": 1291.68,
+   "out": 1297.94,
+   "text": "where you can use these open source models now to do cyber attacks or scan for vulnerabilities.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1319.02,
+   "out": 1321.86,
+   "text": "But I do think it kind of like raises very interesting questions about"
+  },
+  {
+   "who": "guest",
+   "in": 1325.0,
+   "out": 1328.7,
+   "text": "who should have the power to say who gets to use these models and who doesn't get to use these models?",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 1329.27,
+   "out": 1332.99,
+   "text": "Because, like, Anthropic is gating access to the frontier models"
+  },
+  {
+   "who": "guest",
+   "in": 1333.4,
+   "out": 1336.27,
+   "text": "and they're saying only certain people can use these advanced cyber capabilities.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1337.7,
+   "out": 1339.74,
+   "text": "So, like, right now the ability to"
+  },
+  {
+   "who": "guest",
+   "in": 1340.43,
+   "out": 1341.71,
+   "text": "control who has"
+  },
+  {
+   "who": "guest",
+   "in": 1342.53,
+   "out": 1343.29,
+   "text": "this top tier"
+  },
+  {
+   "who": "guest",
+   "in": 1343.54,
+   "out": 1344.42,
+   "text": "cyber access"
+  },
+  {
+   "who": "guest",
+   "in": 1345.52,
+   "out": 1347.26,
+   "text": "is basically Sam Altman and Dario.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1348.4,
+   "out": 1349.96,
+   "text": "And I think they're not elected.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1350.13,
+   "out": 1352.12,
+   "text": "Right. So I think this is an interesting question."
+  },
+  {
+   "who": "guest",
+   "in": 1353.07,
+   "out": 1354.28,
+   "text": "Well, if you have this"
+  },
+  {
+   "who": "guest",
+   "in": 1354.51,
+   "out": 1357.42,
+   "text": "powerful technology, who gets to say how and where it's used?",
+   "role": "payoff"
+  }
+ ]
+}

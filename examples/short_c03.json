@@ -1,0 +1,454 @@
+{
+ "name": "c03",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "src_w": 1280,
+ "src_h": 720,
+ "src": "<work>/source.mp4",
+ "remokit_dir": "../rollup-cold-intro-remotion/scripts",
+ "kit_dir": "../rollup-cold-intro/scripts",
+ "upscale_weights": "<work>/.rollup-env/cold-intro/hf/upscale",
+ "remotion_public": "<work>/remotion/public",
+ "edl": "edl.json",
+ "faces": [
+  "shots.json"
+ ],
+ "words": "words_cap.json",
+ "music": {
+  "file": "<work>/music.wav",
+  "analysis": "../c01/music_analysis.json",
+  "key": "SIGNAL - build 08 Dispatch.wav",
+  "hit": 35.736,
+  "ring_s": 1.25,
+  "jumps": 1,
+  "enabled": false
+ },
+ "scales": [
+  1.15,
+  1.0
+ ],
+ "face_y_frac": 0.31,
+ "recenter_over": 0.28,
+ "split_over_s": 4.2,
+ "transition_frames": 8,
+ "end_clear_frames": 14,
+ "safe": {
+  "center_x": 510,
+  "maxw": 820,
+  "caption_bottom": 1420,
+  "tag_offset_y": 808
+ },
+ "caption_size_anton": 100,
+ "caption_size_playfair": 64,
+ "colour_index": {
+  "guest": 2,
+  "hostR": 0,
+  "hostL": 1,
+  "host": 0
+ },
+ "gold": [
+  "advantage",
+  "Mythos",
+  "abliterated",
+  "power",
+  "Altman",
+  "Dario",
+  "elected",
+  "powerful",
+  "Western",
+  "praying"
+ ],
+ "page_max_words": 3,
+ "page_max_rows": 2,
+ "mix": {
+  "voice_lufs": -16,
+  "bed_lufs": -27,
+  "end_lift_db": 5,
+  "sc_threshold": 0.05,
+  "sc_ratio": 3
+ },
+ "qc_safe": {
+  "top": 220,
+  "bottom": 480,
+  "left": 60,
+  "right": 120
+ },
+ "qc_style_frame_s": 1.85,
+ "grain": 0.03,
+ "intensity": 1.0,
+ "tags": [
+  {
+   "piece": 2,
+   "until_piece": 3,
+   "name": "MUSTAFA AL-BASSAM",
+   "role": "CO-FOUNDER, CELESTIA LABS"
+  }
+ ],
+ "cards": [],
+ "mg_band_top": 880,
+ "mg_band_h": 200,
+ "mgs": [
+  {
+   "type": "warmap",
+   "piece": 0,
+   "at": "taking",
+   "lead": -0.1,
+   "until_piece": 0,
+   "hold": -0.05,
+   "bg": "field",
+   "accent": "#FF3D8B",
+   "alt": "#2EE6FF",
+   "label": "I · THE FRONT LINE",
+   "text": {
+    "big": "THE WESTERN FRONT"
+   },
+   "beats": {
+    "front": [
+     0,
+     "Western"
+    ],
+    "trench": [
+     0,
+     "trenches"
+    ],
+    "hands": [
+     0,
+     "hands"
+    ]
+   },
+   "evidence": [
+    "they're taking the western front",
+    "the defenders are in their trenches with their hands over their head"
+   ]
+  },
+  {
+   "type": "gate",
+   "piece": 4,
+   "at": "Anthropic",
+   "lead": -0.1,
+   "until_piece": 5,
+   "hold": -0.1,
+   "accent": "#A07CFF",
+   "alt": "#2EE6FF",
+   "label": "WHY DEFENDERS LEAD RIGHT NOW",
+   "beats": {
+    "a": [
+     4,
+     "Anthropic"
+    ],
+    "b": [
+     4,
+     "OpenAI"
+    ],
+    "lim": [
+     5,
+     "limited"
+    ],
+    "def": [
+     5,
+     "defenders"
+    ]
+   },
+   "evidence": [
+    "right now defenders",
+    "have that advantage",
+    "anthropic and openai",
+    "have limited access to the top tier cyber models to the defenders"
+   ]
+  },
+  {
+   "type": "dossier",
+   "piece": 7,
+   "at": "If",
+   "lead": -0.1,
+   "until_piece": 8,
+   "hold": -0.05,
+   "bg": "ink",
+   "accent": "#A07CFF",
+   "alt": "#F2B53A",
+   "label": "II · THE GATE",
+   "text": {
+    "big": "APPLY FOR ACCESS"
+   },
+   "beats": {
+    "mythos": [
+     7,
+     "Mythos"
+    ],
+    "apply": [
+     7,
+     "apply"
+    ],
+    "celestia": [
+     8,
+     "Celestia"
+    ],
+    "got": [
+     8,
+     "got"
+    ],
+    "scan": [
+     8,
+     "scan"
+    ]
+   },
+   "evidence": [
+    "if you want access to mythos",
+    "you have to apply for it",
+    "celestia labs has only recently got access to mythos",
+    "we can use it to scan for vulnerabilities"
+   ]
+  },
+  {
+   "type": "ablit",
+   "piece": 11,
+   "at": "open",
+   "lead": -0.1,
+   "until_piece": 13,
+   "hold": -0.1,
+   "accent": "#2EE6FF",
+   "alt": "#FF3D8B",
+   "label": "OPEN SOURCE MODELS",
+   "beats": {
+    "ablit": [
+     12,
+     "abliterated"
+    ],
+    "attack": [
+     13,
+     "attacks"
+    ],
+    "scan": [
+     13,
+     "scan"
+    ]
+   },
+   "evidence": [
+    "because like the open source models",
+    "these abliterated models",
+    "use these open source models now to do cyber attacks or scan for vulnerabilities"
+   ]
+  },
+  {
+   "type": "powertree",
+   "piece": 15,
+   "at": "who",
+   "lead": -0.05,
+   "until_piece": 15,
+   "hold": 0.0,
+   "bg": "ink",
+   "accent": "#A07CFF",
+   "alt": "#F2B53A",
+   "label": "III · THE KEYS",
+   "text": {
+    "big": "WHO SHOULD HAVE\nTHE POWER?",
+    "models": "THESE MODELS",
+    "yes": "GETS TO USE",
+    "no": "DOESN'T"
+   },
+   "beats": {
+    "power": [
+     15,
+     "power"
+    ],
+    "say": [
+     15,
+     "say"
+    ],
+    "gets": [
+     15,
+     "gets"
+    ],
+    "doesnt": [
+     15,
+     "doesn't"
+    ]
+   },
+   "evidence": [
+    "who should have the power to say who gets to use these models and who doesn't get to use these models"
+   ]
+  },
+  {
+   "type": "allow",
+   "piece": 16,
+   "at": "Anthropic",
+   "lead": -0.1,
+   "until_piece": 17,
+   "hold": -0.1,
+   "accent": "#F2B53A",
+   "alt": "#2EE6FF",
+   "label": "ANTHROPIC IS GATING ACCESS",
+   "sub": "ONLY CERTAIN PEOPLE",
+   "beats": {
+    "gate": [
+     16,
+     "gating"
+    ],
+    "only": [
+     17,
+     "only"
+    ]
+   },
+   "evidence": [
+    "anthropic is gating access to the frontier models",
+    "only certain people can use these advanced cyber capabilities"
+   ]
+  },
+  {
+   "type": "keys",
+   "piece": 19,
+   "at": "control",
+   "lead": -0.1,
+   "until_piece": 22,
+   "hold": -0.05,
+   "bg": "field",
+   "accent": "#2EE6FF",
+   "alt": "#A07CFF",
+   "label": "THE KEY HOLDERS",
+   "text": {
+    "big": "WHO CONTROLS",
+    "big2": "TOP-TIER CYBER ACCESS",
+    "n1": "SAM ALTMAN",
+    "s1": "OPENAI · CEO",
+    "n2": "DARIO AMODEI",
+    "s2": "ANTHROPIC · CEO"
+   },
+   "beats": {
+    "control": [
+     19,
+     "control"
+    ],
+    "access": [
+     21,
+     "cyber"
+    ],
+    "sam": [
+     22,
+     "Sam"
+    ],
+    "dario": [
+     22,
+     "Dario"
+    ]
+   },
+   "evidence": [
+    "control who has",
+    "this top tier",
+    "cyber access",
+    "is basically sam altman and dario"
+   ]
+  },
+  {
+   "type": "ballot",
+   "piece": 23,
+   "at": "not",
+   "lead": -0.45,
+   "until_piece": 23,
+   "hold": 0.2,
+   "accent": "#FF3D8B",
+   "alt": "#F2B53A",
+   "label": "",
+   "text": {
+    "big": "NOT ELECTED"
+   },
+   "beats": {
+    "not": [
+     23,
+     "not"
+    ]
+   },
+   "evidence": [
+    "they re not elected"
+   ]
+  },
+  {
+   "type": "ask",
+   "piece": 26,
+   "at": "who",
+   "lead": -0.1,
+   "until_piece": 26,
+   "hold": 0.0,
+   "accent": "#F2B53A",
+   "alt": "#2EE6FF",
+   "label": "",
+   "text": {
+    "big": "WHO GETS TO SAY",
+    "c1": "HOW?",
+    "c2": "WHERE?"
+   },
+   "beats": {
+    "who": [
+     26,
+     "who"
+    ],
+    "how": [
+     26,
+     "how"
+    ],
+    "where": [
+     26,
+     "where"
+    ]
+   },
+   "evidence": [
+    "who gets to say how and where it s used"
+   ]
+  }
+ ],
+ "scales_by_who": {
+  "hostR": [
+   1.3,
+   1.15
+  ]
+ },
+ "max_beat_err_s": 0.12,
+ "sfx": {
+  "dir": "sfx",
+  "timing": "sfx/whoosh_timing.json",
+  "pools": {
+   "enter": [
+    "whoosh-jump",
+    "whoosh-clean"
+   ],
+   "exit": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ],
+   "cut": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ]
+  },
+  "gain": {
+   "enter": 0.34,
+   "exit": 0.28,
+   "cut": 0.32
+  },
+  "max_uses": 4,
+  "under_voice_db": 6,
+  "wipe_frames": 7,
+  "events": [
+   "cutaway_in",
+   "transition"
+  ],
+  "source": "<work>/sfx"
+ },
+ "mg_chin_margin": 56,
+ "mg_band_min_h": 170,
+ "end_tail_s": 0.8,
+ "transition_only_return_to_guest": true,
+ "max_transitions": 0,
+ "cutaway_wipe": false,
+ "cutaway_types": [
+  "access",
+  "code",
+  "dossier",
+  "flood",
+  "keys",
+  "kinetic",
+  "powertree",
+  "trophy",
+  "warmap"
+ ]
+}

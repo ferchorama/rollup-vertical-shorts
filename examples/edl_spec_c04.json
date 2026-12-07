@@ -1,0 +1,215 @@
+{
+ "clip": "c04_end_customer_is_agents",
+ "rule": "doc Clip 4; source 22:46-25:22; the donations/avatars/shadow-influence scenario is the LEFT HOST (camera on hosts 1425.8-1477.1, mouth check), not Mustafa as the doc says; cuts in island gaps or on MMS_FA word edges; no flash-forward; stops before the UBI tangent (25:22)",
+ "pieces": [
+  {
+   "who": "guest",
+   "in": 1366.55,
+   "out": 1368.95,
+   "text": "I think the thing that I'm worried about the most is"
+  },
+  {
+   "who": "guest",
+   "in": 1369.98,
+   "out": 1372.06,
+   "text": "what is actually the next step of AI evolution?",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1372.96,
+   "out": 1374.6,
+   "text": "So far, everyone's been talking about"
+  },
+  {
+   "who": "guest",
+   "in": 1375.36,
+   "out": 1377.14,
+   "text": "these models are getting smarter and more intelligent.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1378.0,
+   "out": 1380.11,
+   "text": "That's not the thing I'm worried about right now. The thing I'm worried about"
+  },
+  {
+   "who": "guest",
+   "in": 1380.8,
+   "out": 1381.93,
+   "text": "is, I think, the next stage:"
+  },
+  {
+   "who": "guest",
+   "in": 1384.03,
+   "out": 1388.45,
+   "text": "well, what happens when the AI becomes economically autonomous?",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 1390.1,
+   "out": 1391.37,
+   "text": "When they start controlling money,"
+  },
+  {
+   "who": "guest",
+   "in": 1392.0,
+   "out": 1393.56,
+   "text": "when they start having their own economy.",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 1394.2,
+   "out": 1395.3,
+   "text": "That's going to be the next stage"
+  },
+  {
+   "who": "guest",
+   "in": 1395.94,
+   "out": 1396.59,
+   "text": "of AGI.",
+   "pad": 0.2
+  },
+  {
+   "who": "guest",
+   "in": 1409.94,
+   "out": 1410.76,
+   "text": "We could very well end up"
+  },
+  {
+   "who": "guest",
+   "in": 1411.13,
+   "out": 1412.52,
+   "text": "in a future scenario where"
+  },
+  {
+   "who": "guest",
+   "in": 1415.43,
+   "out": 1416.92,
+   "text": "the vast majority of wealth on the planet"
+  },
+  {
+   "who": "guest",
+   "in": 1417.48,
+   "out": 1418.07,
+   "text": "is controlled"
+  },
+  {
+   "who": "guest",
+   "in": 1418.42,
+   "out": 1419.28,
+   "text": "by autonomous agents.",
+   "pad": 0.2
+  },
+  {
+   "who": "hostL",
+   "in": 1439.71,
+   "out": 1443.18,
+   "text": "What's a lot more likely in the near term is something that you're describing.",
+   "pad": 0.1
+  },
+  {
+   "who": "hostL",
+   "in": 1443.25,
+   "out": 1454.3,
+   "text": "If agents do get economic welfare and they are able to accumulate wealth, they could make donations strategically to a particular politician and"
+  },
+  {
+   "who": "hostL",
+   "in": 1455.32,
+   "out": 1463.63,
+   "text": "spin up their own avatars, if you will, digital avatars, right? Where they have an email address, they have an entire digital presence,"
+  },
+  {
+   "who": "hostL",
+   "in": 1463.98,
+   "out": 1467.85,
+   "text": "and they're able to send these politicians money, donate to their campaigns,"
+  },
+  {
+   "who": "hostL",
+   "in": 1469.4,
+   "out": 1470.8,
+   "text": "influence AI regulation,"
+  },
+  {
+   "who": "hostL",
+   "in": 1471.12,
+   "out": 1477.04,
+   "text": "and ultimately do have some sort of shadow influence over some politicians without being elected themselves.",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 1477.17,
+   "out": 1477.53,
+   "text": "I think that's"
+  },
+  {
+   "who": "guest",
+   "in": 1478.74,
+   "out": 1479.68,
+   "text": "a very valid concern.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1492.3,
+   "out": 1493.25,
+   "text": "And if you think about it,"
+  },
+  {
+   "who": "guest",
+   "in": 1497.16,
+   "out": 1499.62,
+   "text": "the end customer in this economy is no longer humans.",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 1500.55,
+   "out": 1502.37,
+   "text": "The end customer is agents.",
+   "pad": 0.2
+  },
+  {
+   "who": "guest",
+   "in": 1502.69,
+   "out": 1504.68,
+   "text": "And the reason why that's the case is because"
+  },
+  {
+   "who": "guest",
+   "in": 1505.81,
+   "out": 1507.85,
+   "text": "it will become like a survival of the fittest.",
+   "pad": 0.15,
+   "scale": 1.0
+  },
+  {
+   "who": "guest",
+   "in": 1512.62,
+   "out": 1514.9,
+   "text": "The agents that survive will be the ones that",
+   "scale": 1.15
+  },
+  {
+   "who": "guest",
+   "in": 1515.68,
+   "out": 1516.46,
+   "text": "accumulate resources.",
+   "pad": 0.2,
+   "scale": 1.0
+  },
+  {
+   "who": "guest",
+   "in": 1519.02,
+   "out": 1522.02,
+   "text": "The agents could very well potentially become like life forms in their own right.",
+   "role": "payoff"
+  }
+ ]
+}

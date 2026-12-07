@@ -1,0 +1,170 @@
+{
+ "clip": "c06_corporations_proto_agi",
+ "rule": "doc Clip 6; source 48:51-50:26.8; question is the LEFT host (mouth check 2950-2953); 'and power' at 2994.4 is a host interjection (guest mouth closed) so dropped; CTC: 'amalgamation' (123.9 vs agglomeration 130.6, doc's 'organization' 133.6); ends at the camera cut 3026.8, before C07's host question; 'similar to the problem of corporate alignment' DROPPED: CTC prefers 'software' by 4.4-5.8 nats and isolated Whisper large-v3 also hears 'software alignment'",
+ "pieces": [
+  {
+   "who": "hostL",
+   "in": 2931.88,
+   "out": 2936.24,
+   "text": "Agents are moving in one direction, humans and social consensus is moving in another.",
+   "pad": 0.15
+  },
+  {
+   "who": "hostL",
+   "in": 2943.8,
+   "out": 2948.76,
+   "text": "Do you think the way that the market has responded in recent times to the core values back then,"
+  },
+  {
+   "who": "hostL",
+   "in": 2949.86,
+   "out": 2951.0,
+   "text": "Are people disillusioned,"
+  },
+  {
+   "who": "hostL",
+   "in": 2951.18,
+   "out": 2953.8,
+   "text": "or do you think we should continue to maintain these core values in the chain?"
+  },
+  {
+   "who": "guest",
+   "in": 2954.42,
+   "out": 2956.72,
+   "text": "I think the core values are more important than ever,"
+  },
+  {
+   "who": "guest",
+   "in": 2957.1,
+   "out": 2959.69,
+   "text": "especially in a world where AI is becoming more and more prominent.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 2961.84,
+   "out": 2962.99,
+   "text": "If you think about, like, the original"
+  },
+  {
+   "who": "guest",
+   "in": 2964.35,
+   "out": 2965.65,
+   "text": "goal of blockchains in general,"
+  },
+  {
+   "who": "guest",
+   "in": 2966.06,
+   "out": 2968.15,
+   "text": "it's always been to how can we create systems"
+  },
+  {
+   "who": "guest",
+   "in": 2968.8,
+   "out": 2971.41,
+   "text": "where we don't have to trust corporations, or we can"
+  },
+  {
+   "who": "guest",
+   "in": 2971.61,
+   "out": 2974.29,
+   "text": "get rid of the middlemen, because we don't trust the middlemen, because the middlemen"
+  },
+  {
+   "who": "guest",
+   "in": 2975.08,
+   "out": 2975.8,
+   "text": "can become corrupt.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 2980.17,
+   "out": 2981.82,
+   "text": "This problem of not trusting corporations,"
+  },
+  {
+   "who": "guest",
+   "in": 2982.46,
+   "out": 2984.03,
+   "text": "it's a similar problem of not trusting AI,"
+  },
+  {
+   "who": "guest",
+   "in": 2984.66,
+   "out": 2987.2,
+   "text": "because corporations are basically like proto-AGI.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 2988.66,
+   "out": 2990.2,
+   "text": "They're like an early version of AGI,"
+  },
+  {
+   "who": "guest",
+   "in": 2990.23,
+   "out": 2991.45,
+   "text": "they're basically like this amalgamation"
+  },
+  {
+   "who": "guest",
+   "in": 2993.44,
+   "out": 2994.3,
+   "text": "of human intelligence."
+  },
+  {
+   "who": "guest",
+   "voice": "hostL",
+   "in": 2994.36,
+   "out": 2995.03,
+   "text": "And power."
+  },
+  {
+   "who": "guest",
+   "in": 2995.72,
+   "out": 2999.16,
+   "text": "Exactly, yeah, and power. And corporations can become misaligned with human,"
+  },
+  {
+   "who": "guest",
+   "in": 2999.83,
+   "out": 3001.81,
+   "text": "individual human interests and societies.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 3009.1,
+   "out": 3011.63,
+   "text": "As I said, like, the original purpose of blockchains was how do we"
+  },
+  {
+   "who": "guest",
+   "in": 3012.8,
+   "out": 3016.17,
+   "text": "create economic systems in a world where we can't trust corporations.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 3017.7,
+   "out": 3020.12,
+   "text": "I think that's actually gonna become more important than ever,"
+  },
+  {
+   "who": "guest",
+   "in": 3021.07,
+   "out": 3024.04,
+   "text": "because now the question is just evolving to how can we create economic systems"
+  },
+  {
+   "who": "guest",
+   "in": 3024.7,
+   "out": 3026.78,
+   "text": "in a world where we can't trust AI to be aligned.",
+   "role": "payoff"
+  }
+ ]
+}

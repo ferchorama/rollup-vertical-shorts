@@ -1,0 +1,225 @@
+{
+ "clip": "c01_bug_bounty",
+ "rule": "cuts sit in island gaps (>=60 ms below -55 dB) from islands.json; the two in-island cuts use wav2vec2 FA boundaries; v2: hosts' question inserted after the hook (stutter 'is' and 'again' removed; the unverified 'PHP' term and the Binance $6B line excluded); v3: hook = the $1M -> $10K drop (flash-forward of pieces 12-13), replaces 'The cost of that has collapsed 100x'; v4: no flash-forward hook, no opening host question: the short is the full segment from \"Here's the interesting thing, right?\"; restored \"so easy to find. The sheer cost of finding them has dropped.\"",
+ "pieces": [
+  {
+   "who": "guest",
+   "in": 1058.95,
+   "out": 1059.89,
+   "text": "Here's the interesting thing, right?"
+  },
+  {
+   "who": "guest",
+   "in": 1060.82,
+   "out": 1062.25,
+   "text": "Let's take Celestia as an example."
+  },
+  {
+   "who": "guest",
+   "in": 1062.93,
+   "out": 1067.65,
+   "text": "Celestia, we have a bug bounty program where we pay people if they find critical vulnerabilities in Celestia.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 1068.43,
+   "out": 1069.29,
+   "text": "Just a year ago,"
+  },
+  {
+   "who": "guest",
+   "in": 1071.57,
+   "out": 1074.17,
+   "text": "the top prize, if you found like a vulnerability in Celestia where you can"
+  },
+  {
+   "who": "guest",
+   "in": 1075.46,
+   "out": 1077.48,
+   "text": "shut down a network or steal funds,"
+  },
+  {
+   "who": "guest",
+   "in": 1078.0,
+   "out": 1079.89,
+   "text": "it was like a $1 million prize.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1081.28,
+   "out": 1082.79,
+   "text": "But now it's only a $10,000 prize.",
+   "pad": 0.18
+  },
+  {
+   "who": "guest",
+   "in": 1084.85,
+   "out": 1087.81,
+   "text": "We were inundated with so many AI-generated vulnerabilities.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1089.25,
+   "out": 1090.73,
+   "text": "The cost of finding vulnerability"
+  },
+  {
+   "who": "guest",
+   "in": 1090.97,
+   "out": 1091.67,
+   "text": "has collapsed"
+  },
+  {
+   "who": "guest",
+   "in": 1092.43,
+   "out": 1093.02,
+   "text": "using AI.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 1095.82,
+   "out": 1096.98,
+   "text": "Because previously the bottleneck"
+  },
+  {
+   "who": "guest",
+   "in": 1097.34,
+   "out": 1098.11,
+   "text": "was human labor,"
+  },
+  {
+   "who": "guest",
+   "in": 1099.18,
+   "out": 1101.6,
+   "text": "people sitting down reading the code to find vulnerabilities.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1102.46,
+   "out": 1105.9,
+   "text": "That's not the case anymore. The cost of that has collapsed 100x"
+  },
+  {
+   "who": "guest",
+   "in": 1107.38,
+   "out": 1108.66,
+   "text": "in terms of finding these vulnerabilities.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1109.18,
+   "out": 1109.99,
+   "text": "And so we've had to make"
+  },
+  {
+   "who": "guest",
+   "in": 1110.99,
+   "out": 1111.33,
+   "text": "the top"
+  },
+  {
+   "who": "guest",
+   "in": 1111.82,
+   "out": 1113.39,
+   "text": "prize for a bug bounty program only 10K,"
+  },
+  {
+   "who": "guest",
+   "in": 1113.97,
+   "out": 1115.36,
+   "text": "because it's so easy to find.",
+   "pad": 0.15
+  },
+  {
+   "who": "guest",
+   "in": 1116.98,
+   "out": 1117.92,
+   "text": "The sheer cost of"
+  },
+  {
+   "who": "guest",
+   "in": 1118.43,
+   "out": 1119.71,
+   "text": "finding them has dropped.",
+   "pad": 0.12
+  },
+  {
+   "who": "hostR",
+   "in": 1119.87,
+   "out": 1122.41,
+   "text": "And so that's helpful for the defenders too, then?"
+  },
+  {
+   "who": "hostR",
+   "in": 1123.06,
+   "out": 1124.84,
+   "text": "Right? Because then you can harden your systems.",
+   "pad": 0.1
+  },
+  {
+   "who": "guest",
+   "in": 1126.11,
+   "out": 1127.26,
+   "text": "That's why I say that,"
+  },
+  {
+   "who": "guest",
+   "in": 1128.2,
+   "out": 1129.28,
+   "text": "in some way, if you think about it,"
+  },
+  {
+   "who": "guest",
+   "in": 1130.36,
+   "out": 1131.8,
+   "text": "the AI models are actually"
+  },
+  {
+   "who": "guest",
+   "in": 1132.06,
+   "out": 1135.95,
+   "text": "quite democratic, because the both attackers and defenders have access to them.",
+   "pad": 0.15,
+   "gain": [
+    [
+     1135.5,
+     1135.92,
+     12
+    ]
+   ]
+  },
+  {
+   "who": "guest",
+   "in": 1137.55,
+   "out": 1140.13,
+   "text": "I don't think it necessarily gives attackers upper hand. I actually think"
+  },
+  {
+   "who": "guest",
+   "in": 1142.33,
+   "out": 1145.36,
+   "text": "if the defenders are using it properly, the defenders will actually have the upper hand.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 1146.74,
+   "out": 1149.53,
+   "text": "because human labor is no longer the bottleneck. They can just mass scan.",
+   "pad": 0.12
+  },
+  {
+   "who": "guest",
+   "in": 1150.1,
+   "out": 1152.43,
+   "text": "They can easily find vulnerabilities in their systems.",
+   "role": "payoff"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "name": "c07",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "src_w": 1280,
+ "src_h": 720,
+ "src": "<work>/source.mp4",
+ "remokit_dir": "../rollup-cold-intro-remotion/scripts",
+ "kit_dir": "../rollup-cold-intro/scripts",
+ "upscale_weights": "<work>/.rollup-env/cold-intro/hf/upscale",
+ "remotion_public": "<work>/remotion/public",
+ "edl": "edl.json",
+ "faces": [
+  "shots.json"
+ ],
+ "words": "words_cap.json",
+ "music": {
+  "file": "<work>/music.wav",
+  "analysis": "../c01/music_analysis.json",
+  "key": "SIGNAL - build 08 Dispatch.wav",
+  "hit": 35.736,
+  "ring_s": 1.25,
+  "jumps": 1,
+  "enabled": false
+ },
+ "scales": [
+  1.15,
+  1.0
+ ],
+ "face_y_frac": 0.31,
+ "recenter_over": 0.28,
+ "split_over_s": 7.0,
+ "transition_frames": 8,
+ "end_clear_frames": 14,
+ "safe": {
+  "center_x": 510,
+  "maxw": 820,
+  "caption_bottom": 1420,
+  "tag_offset_y": 808
+ },
+ "caption_size_anton": 100,
+ "caption_size_playfair": 64,
+ "colour_index": {
+  "guest": 2,
+  "hostR": 0,
+  "hostL": 1,
+  "host": 1
+ },
+ "gold": [
+  "Celestia",
+  "coordination",
+  "alignment",
+  "intelligence",
+  "social",
+  "consensus",
+  "values",
+  "rules",
+  "fork",
+  "forking",
+  "important",
+  "power",
+  "token",
+  "governance",
+  "Cosmos",
+  "module",
+  "tokens",
+  "screwed",
+  "AI",
+  "economic",
+  "CIA's",
+  "venture",
+  "feds"
+ ],
+ "page_max_words": 3,
+ "page_max_rows": 2,
+ "mix": {
+  "voice_lufs": -16,
+  "bed_lufs": -27,
+  "end_lift_db": 5,
+  "sc_threshold": 0.05,
+  "sc_ratio": 3
+ },
+ "qc_safe": {
+  "top": 220,
+  "bottom": 480,
+  "left": 60,
+  "right": 120
+ },
+ "qc_style_frame_s": 1.85,
+ "grain": 0.03,
+ "intensity": 1.0,
+ "tags": [
+  {
+   "piece": 1,
+   "until_piece": 4,
+   "name": "MUSTAFA AL-BASSAM",
+   "role": "CO-FOUNDER, CELESTIA LABS"
+  }
+ ],
+ "cards": [],
+ "mg_band_top": 880,
+ "mg_band_h": 200,
+ "mgs": [
+  {
+   "type": "social",
+   "piece": 5,
+   "at": "the",
+   "lead": -0.1,
+   "until_piece": 6,
+   "hold": -0.15,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "TO ME",
+   "text": {
+    "big": "SOCIAL LAYER",
+    "b": "THE CHAIN"
+   },
+   "beats": {
+    "social": [
+     6,
+     "social"
+    ]
+   },
+   "evidence": [
+    "the whole purpose of a blockchain",
+    "is the social consensus layer"
+   ],
+   "cx": 540
+  },
+  {
+   "type": "rulebook",
+   "piece": 8,
+   "at": "with",
+   "lead": -0.1,
+   "until_piece": 8,
+   "hold": -0.1,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "THE SOCIAL CONSENSUS LAYER",
+   "text": {
+    "big": "PROTOCOL RULES"
+   },
+   "beats": {
+    "people": [
+     8,
+     "with"
+    ],
+    "values": [
+     8,
+     "values"
+    ],
+    "define": [
+     8,
+     "define"
+    ],
+    "rules": [
+     8,
+     "rule"
+    ]
+   },
+   "evidence": [
+    "with a certain set of values can get together and define",
+    "a rule of an economic system on chain"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "fork",
+   "piece": 10,
+   "at": "They",
+   "lead": -0.1,
+   "until_piece": 11,
+   "hold": -0.15,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "HARD FORK",
+   "text": {
+    "big": "NEW RULES"
+   },
+   "beats": {
+    "fork": [
+     10,
+     "fork"
+    ],
+    "change": [
+     11,
+     "change"
+    ]
+   },
+   "evidence": [
+    "they can hard fork the chain",
+    "they can change the rules by hard forking"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "feature",
+   "piece": 12,
+   "at": "hard",
+   "lead": -0.1,
+   "until_piece": 13,
+   "hold": -0.1,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "TO ME",
+   "text": {
+    "a": "HARD FORKING",
+    "big": "MOST IMPORTANT FEATURE"
+   },
+   "beats": {
+    "most": [
+     13,
+     "most"
+    ]
+   },
+   "evidence": [
+    "hard forking",
+    "the most important feature of a blockchain"
+   ],
+   "cx": 540
+  },
+  {
+   "type": "module",
+   "piece": 20,
+   "at": "to",
+   "lead": -0.1,
+   "until_piece": 21,
+   "hold": -0.1,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "WHAT CELESTIA REMOVED",
+   "text": {
+    "m": "GOVERNANCE",
+    "big": "COSMOS GOVERNANCE MODULE"
+   },
+   "beats": {
+    "token": [
+     20,
+     "to"
+    ],
+    "remove": [
+     20,
+     "remove"
+    ],
+    "cosmos": [
+     21,
+     "Cosmos"
+    ]
+   },
+   "evidence": [
+    "to remove",
+    "the cosmos governance module"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "whale",
+   "piece": 23,
+   "at": "whoever",
+   "lead": -0.1,
+   "until_piece": 27,
+   "hold": 0.0,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "TOKEN-HOLDER GOVERNANCE",
+   "text": {
+    "a": "MOST TOKENS MAKE THE RULES",
+    "big": "YOU'RE ALREADY SCREWED"
+   },
+   "beats": {
+    "most": [
+     23,
+     "most"
+    ],
+    "screwed": [
+     24,
+     "screwed"
+    ],
+    "ai": [
+     26,
+     "AI"
+    ]
+   },
+   "evidence": [
+    "whoever has the most tokens",
+    "you re already screwed",
+    "becomes economic"
+   ],
+   "bg": "ink"
+  },
+  {
+   "type": "feds",
+   "piece": 30,
+   "at": "accumulating",
+   "lead": 0.0,
+   "until_piece": 30,
+   "hold": -1.66,
+   "accent": "#2EE6FF",
+   "alt": "#FFFFFF",
+   "label": "A HYPOTHETICAL",
+   "text": {
+    "v": "VENTURE ARM"
+   },
+   "beats": {
+    "cia": [
+     30,
+     "accumulating"
+    ],
+    "acc": [
+     30,
+     "much"
+    ],
+    "feds": [
+     30,
+     "sudden"
+    ]
+   },
+   "evidence": [
+    "accumulating as much celestia as possible",
+    "all of a sudden your chain"
+   ],
+   "bg": "ink"
+  }
+ ],
+ "scales_by_who": {
+  "hostR": [
+   1.3,
+   1.15
+  ],
+  "hostL": [
+   1.3,
+   1.15
+  ]
+ },
+ "max_beat_err_s": 0.12,
+ "sfx": {
+  "dir": "sfx",
+  "timing": "sfx/whoosh_timing.json",
+  "pools": {
+   "enter": [
+    "whoosh-jump",
+    "whoosh-clean"
+   ],
+   "exit": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ],
+   "cut": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ]
+  },
+  "gain": {
+   "enter": 0.34,
+   "exit": 0.28,
+   "cut": 0.32
+  },
+  "max_uses": 4,
+  "under_voice_db": 6,
+  "wipe_frames": 7,
+  "events": [
+   "cutaway_in",
+   "transition"
+  ],
+  "source": "<work>/sfx"
+ },
+ "mg_chin_margin": 56,
+ "mg_band_min_h": 170,
+ "end_tail_s": 0.8,
+ "transition_only_return_to_guest": true,
+ "max_transitions": 0,
+ "cutaway_wipe": false,
+ "cutaway_types": [
+  "rulebook",
+  "fork",
+  "module",
+  "feds",
+  "whale"
+ ]
+}

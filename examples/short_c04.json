@@ -1,0 +1,522 @@
+{
+ "name": "c04",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "src_w": 1280,
+ "src_h": 720,
+ "src": "<work>/source.mp4",
+ "remokit_dir": "../rollup-cold-intro-remotion/scripts",
+ "kit_dir": "../rollup-cold-intro/scripts",
+ "upscale_weights": "<work>/.rollup-env/cold-intro/hf/upscale",
+ "remotion_public": "<work>/remotion/public",
+ "edl": "edl.json",
+ "faces": [
+  "shots.json"
+ ],
+ "words": "words_cap.json",
+ "music": {
+  "file": "<work>/music.wav",
+  "analysis": "../c01/music_analysis.json",
+  "key": "SIGNAL - build 08 Dispatch.wav",
+  "hit": 35.736,
+  "ring_s": 1.25,
+  "jumps": 1,
+  "enabled": false
+ },
+ "scales": [
+  1.15,
+  1.0
+ ],
+ "face_y_frac": 0.31,
+ "recenter_over": 0.28,
+ "split_over_s": 4.2,
+ "transition_frames": 8,
+ "end_clear_frames": 14,
+ "safe": {
+  "center_x": 510,
+  "maxw": 820,
+  "caption_bottom": 1420,
+  "tag_offset_y": 808
+ },
+ "caption_size_anton": 100,
+ "caption_size_playfair": 64,
+ "colour_index": {
+  "guest": 2,
+  "hostR": 0,
+  "hostL": 1,
+  "host": 1
+ },
+ "gold": [
+  "evolution",
+  "smarter",
+  "autonomous",
+  "AGI",
+  "wealth",
+  "agents",
+  "donations",
+  "avatars",
+  "shadow",
+  "elected",
+  "customer",
+  "fittest",
+  "life",
+  "forms"
+ ],
+ "page_max_words": 3,
+ "page_max_rows": 2,
+ "mix": {
+  "voice_lufs": -16,
+  "bed_lufs": -27,
+  "end_lift_db": 5,
+  "sc_threshold": 0.05,
+  "sc_ratio": 3
+ },
+ "qc_safe": {
+  "top": 220,
+  "bottom": 480,
+  "left": 60,
+  "right": 120
+ },
+ "qc_style_frame_s": 1.85,
+ "grain": 0.03,
+ "intensity": 1.0,
+ "tags": [
+  {
+   "piece": 0,
+   "until_piece": 0,
+   "name": "MUSTAFA AL-BASSAM",
+   "role": "CO-FOUNDER, CELESTIA LABS"
+  }
+ ],
+ "cards": [],
+ "mg_band_top": 880,
+ "mg_band_h": 200,
+ "mgs": [
+  {
+   "type": "evo",
+   "piece": 1,
+   "at": "what",
+   "lead": -0.1,
+   "until_piece": 1,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "THE NEXT STEP OF",
+   "text": {
+    "big": "AI EVOLUTION?"
+   },
+   "beats": {
+    "evo": [
+     1,
+     "evolution?"
+    ]
+   },
+   "evidence": [
+    "what is actually the next step of ai evolution"
+   ],
+   "bg": "cells"
+  },
+  {
+   "type": "ladder",
+   "piece": 3,
+   "at": "these",
+   "lead": -0.1,
+   "until_piece": 4,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "EVERYONE'S BEEN TALKING ABOUT",
+   "text": {
+    "cur": "0",
+    "big": "SMARTER"
+   },
+   "beats": {
+    "lit": [
+     3,
+     "smarter"
+    ],
+    "strike": [
+     4,
+     "not"
+    ]
+   },
+   "evidence": [
+    "everyone s been talking about",
+    "these models are getting smarter",
+    "that s not the thing i m worried about"
+   ]
+  },
+  {
+   "type": "autonomy",
+   "piece": 6,
+   "at": "what",
+   "lead": -0.1,
+   "until_piece": 8,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "THE NEXT STAGE",
+   "text": {
+    "big": "ECONOMICALLY\nAUTONOMOUS",
+    "m": "CONTROLLING MONEY",
+    "o": "THEIR OWN ECONOMY"
+   },
+   "beats": {
+    "eco": [
+     6,
+     "economically"
+    ],
+    "money": [
+     7,
+     "money"
+    ],
+    "own": [
+     8,
+     "economy"
+    ]
+   },
+   "evidence": [
+    "what happens when the ai becomes economically autonomous",
+    "when they start controlling money",
+    "when they start having their own economy"
+   ],
+   "bg": "cells"
+  },
+  {
+   "type": "ladder",
+   "piece": 9,
+   "at": "That's",
+   "lead": 0.0,
+   "until_piece": 10,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "THE NEXT STAGE OF AGI",
+   "text": {
+    "cur": "1",
+    "big": "ECONOMICALLY AUTONOMOUS"
+   },
+   "beats": {
+    "lit": [
+     9,
+     "next"
+    ]
+   },
+   "evidence": [
+    "that s going to be the next stage",
+    "of agi"
+   ]
+  },
+  {
+   "type": "wealth",
+   "piece": 11,
+   "at": "We",
+   "lead": 0.0,
+   "until_piece": 15,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "WEALTH ON THE PLANET",
+   "text": {
+    "a": "HUMANS",
+    "b": "AUTONOMOUS AGENTS"
+   },
+   "beats": {
+    "vast": [
+     13,
+     "vast"
+    ],
+    "agents": [
+     15,
+     "agents"
+    ]
+   },
+   "evidence": [
+    "the vast majority of wealth on the planet",
+    "is controlled",
+    "by autonomous agents"
+   ]
+  },
+  {
+   "type": "donate",
+   "piece": 17,
+   "at": "accumulate",
+   "lead": -0.1,
+   "until_piece": 17,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "IF AGENTS ACCUMULATE WEALTH",
+   "text": {
+    "big": "DONATIONS",
+    "s": "STRATEGICALLY",
+    "p": "A POLITICIAN"
+   },
+   "beats": {
+    "donate": [
+     17,
+     "donations"
+    ],
+    "strat": [
+     17,
+     "strategically"
+    ],
+    "pol": [
+     17,
+     "politician"
+    ]
+   },
+   "evidence": [
+    "they are able to accumulate wealth",
+    "they could make donations strategically to a particular politician"
+   ],
+   "bg": "cells"
+  },
+  {
+   "type": "avatar",
+   "piece": 18,
+   "at": "spin",
+   "lead": 0.0,
+   "until_piece": 18,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "SPIN UP DIGITAL AVATARS",
+   "text": {
+    "e": "EMAIL ADDRESS",
+    "p": "DIGITAL PRESENCE"
+   },
+   "beats": {
+    "digital": [
+     18,
+     "digital"
+    ],
+    "email": [
+     18,
+     "email"
+    ],
+    "presence": [
+     18,
+     "presence"
+    ]
+   },
+   "evidence": [
+    "spin up their own avatars",
+    "digital avatars",
+    "where they have an email address",
+    "they have an entire digital presence"
+   ]
+  },
+  {
+   "type": "playbook",
+   "piece": 19,
+   "at": "and",
+   "lead": 0.0,
+   "until_piece": 20,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "AND THEY'RE ABLE TO",
+   "text": {
+    "r0": "SEND POLITICIANS MONEY",
+    "r1": "DONATE TO CAMPAIGNS",
+    "r2": "INFLUENCE AI REGULATION"
+   },
+   "beats": {
+    "r0": [
+     19,
+     "send"
+    ],
+    "r1": [
+     19,
+     "donate"
+    ],
+    "r2": [
+     20,
+     "influence"
+    ]
+   },
+   "evidence": [
+    "they re able to send these politicians money",
+    "donate to their campaigns",
+    "influence ai regulation"
+   ]
+  },
+  {
+   "type": "shadow",
+   "piece": 21,
+   "at": "shadow",
+   "lead": -0.25,
+   "until_piece": 21,
+   "hold": -0.25,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "ULTIMATELY",
+   "text": {
+    "big": "SHADOW INFLUENCE",
+    "w": "WITHOUT BEING ELECTED"
+   },
+   "beats": {
+    "shadow": [
+     21,
+     "shadow"
+    ],
+    "without": [
+     21,
+     "without"
+    ]
+   },
+   "evidence": [
+    "some sort of shadow influence over some politicians without being elected themselves"
+   ],
+   "bg": "cells"
+  },
+  {
+   "type": "customer",
+   "piece": 25,
+   "at": "end",
+   "lead": -0.15,
+   "until_piece": 26,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "IF YOU THINK ABOUT IT",
+   "text": {
+    "big": "THE END CUSTOMER",
+    "h": "HUMANS",
+    "a": "AGENTS"
+   },
+   "beats": {
+    "humans": [
+     25,
+     "humans"
+    ],
+    "agents": [
+     26,
+     "agents"
+    ]
+   },
+   "evidence": [
+    "the end customer in this economy is no longer humans",
+    "the end customer is agents"
+   ],
+   "bg": "cells"
+  },
+  {
+   "type": "fittest",
+   "piece": 28,
+   "at": "it",
+   "lead": -0.05,
+   "until_piece": 30,
+   "hold": -0.15,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "SURVIVAL OF THE FITTEST",
+   "text": {},
+   "beats": {
+    "survive": [
+     29,
+     "survive"
+    ],
+    "res": [
+     30,
+     "accumulate"
+    ]
+   },
+   "evidence": [
+    "it will become like a survival of the fittest",
+    "the agents that survive will be the ones that",
+    "accumulate resources"
+   ]
+  },
+  {
+   "type": "evo",
+   "piece": 31,
+   "at": "The",
+   "lead": -0.1,
+   "until_piece": 31,
+   "hold": 0.0,
+   "accent": "#C8FF3A",
+   "alt": "#FFFFFF",
+   "label": "THE AGENTS COULD BECOME",
+   "text": {
+    "big": "LIFE FORMS",
+    "final": "1"
+   },
+   "beats": {
+    "evo": [
+     31,
+     "life"
+    ]
+   },
+   "evidence": [
+    "the agents could very well potentially become like life forms in their own right"
+   ],
+   "bg": "cells"
+  }
+ ],
+ "scales_by_who": {
+  "hostR": [
+   1.3,
+   1.15
+  ],
+  "hostL": [
+   1.3,
+   1.15
+  ]
+ },
+ "max_beat_err_s": 0.12,
+ "sfx": {
+  "dir": "sfx",
+  "timing": "sfx/whoosh_timing.json",
+  "pools": {
+   "enter": [
+    "whoosh-jump",
+    "whoosh-clean"
+   ],
+   "exit": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ],
+   "cut": [
+    "whoosh-clean",
+    "whoosh-jump"
+   ]
+  },
+  "gain": {
+   "enter": 0.34,
+   "exit": 0.28,
+   "cut": 0.32
+  },
+  "max_uses": 4,
+  "under_voice_db": 6,
+  "wipe_frames": 7,
+  "events": [
+   "cutaway_in",
+   "transition"
+  ],
+  "source": "<work>/sfx"
+ },
+ "mg_chin_margin": 56,
+ "mg_band_min_h": 170,
+ "end_tail_s": 0.8,
+ "transition_only_return_to_guest": true,
+ "max_transitions": 0,
+ "cutaway_wipe": false,
+ "cutaway_types": [
+  "flood",
+  "code",
+  "access",
+  "trophy",
+  "warmap",
+  "dossier",
+  "kinetic",
+  "keys",
+  "evo",
+  "autonomy",
+  "donate",
+  "shadow",
+  "customer"
+ ]
+}
