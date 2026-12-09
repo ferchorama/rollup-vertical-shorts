@@ -67,6 +67,8 @@ still_*.png
 *.mts
 *.m2ts
 *.wav
+# the shipped Earshot takes (648 KB) are part of the skill
+!assets/sfx/*.wav
 *.m4a
 *.aac
 *.flac
@@ -109,3 +111,6 @@ logs/
 Thumbs.db
 ehthumbs.db
 desktop.ini
+
+# machine-local paths (earshot_sfx.py)
+.rollup-local.json

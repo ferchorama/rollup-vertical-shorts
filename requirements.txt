@@ -1,0 +1,8 @@
+# rollup-vertical-shorts: Python dependencies (setup.ps1 / setup.sh install these into <work>/.venv)
+numpy>=1.24
+opencv-python-headless>=4.8     # qc.py face check, motion/overlap/caption scans
+pillow>=10
+soundfile>=0.12                 # audit_audio.py
+faster-whisper>=1.0             # asr*.py, islands.py, qc.py
+# Earshot procedural SFX (earshot_sfx.py), pinned to the commit the shipped takes were made with
+earshot[images] @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97

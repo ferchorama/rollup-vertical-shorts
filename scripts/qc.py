@@ -41,7 +41,8 @@ grab = lambda k: float(re.search(k + r":\s+(-?[\d.]+)", summ).group(1))
 report["loudness"] = dict(integrated_lufs=grab("I"), lra_lu=grab("LRA"), true_peak_dbtp=grab("Peak"))
 
 # 3 re-transcribe + diff -----------------------------------------------------------------------------
-sys.path[:0] = [C["kit_dir"]]
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import siblings  # noqa: E402
+KIT = siblings.use(C, HERE, "kit_dir", "remokit_dir")
 import introkit as ik  # noqa: E402
 ik._cuda_dll_bootstrap()
 from faster_whisper import WhisperModel  # noqa: E402
@@ -80,7 +81,7 @@ report["transcript"] = dict(caption_words=len(A), asr_words=len(B), matched=int(
                             differences=errors, asr_text=" ".join(w["w"] for w in asr))
 
 # 4 frame at every cut --------------------------------------------------------------------------------
-det = cv2.FaceDetectorYN.create(str(Path(C["kit_dir"]).parent / "assets/models/face_detection_yunet_2023mar.onnx"), "", (W, H), 0.6, 0.3, 20)
+det = cv2.FaceDetectorYN.create(str(KIT["kit_dir"].parent / "assets/models/face_detection_yunet_2023mar.onnx"), "", (W, H), 0.6, 0.3, 20)
 cuts, f = [], 0
 segs_p = props["segments"]
 mid_transition = []
@@ -95,7 +96,7 @@ ink_by_frame = []
 for c in props["captions"]:
     ink_by_frame.append((c["from"], c["from"] + c["frames"], c["words"]))
 rows, thumbs = [], []
-font = ImageFont.truetype(str(Path(C["remokit_dir"]).parent / "assets/fonts/JetBrainsMono[wght].ttf"), 26)
+font = ImageFont.truetype(str(KIT["remokit_dir"].parent / "assets/fonts/JetBrainsMono[wght].ttf"), 26)
 for k, fno in cuts:
     t = fno / FPS
     png = out / f"cut{k:02d}.png"

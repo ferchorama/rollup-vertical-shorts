@@ -70,8 +70,8 @@ comes from a mistake made or caught on that clip. The working project is in
   very valid concern… as I said…") confirms it. Check `shots.json` camera cuts + a mouth strip for every long passage.
 * **Hosts:** in the Mustafa episode the right-seat host (curly hair, glasses) is **Andy** (user, 2026-12-04). The left
   seat is unconfirmed: don't name him on screen.
-* **Whooshes: only `whoosh-clean` and `whoosh-jump`** from
-  the reference project's `public/sfx` folder (user rule; see §7b).
+* **Sound effects: Earshot only** (user 2026-12-08), from this skill's `assets/sfx` (made by
+  `scripts/earshot_sfx.py`, set `shorts`). Whooshes plus a few soft accents are allowed; see §7b.
 * **Every short in a series gets its own approach to animation, graphics and storytelling** (user, on C03).
   Don't reuse another short's graphic types or backdrop; design new ones from that clip's own images (C03: a war map
   for "the Western Front", a paper access form + stamp for "you have to apply", key-holder plates for "who controls").
@@ -102,7 +102,7 @@ A rule that the user states in a message goes in this table the same turn, with 
 | S3 | No stammers, repeats or in-sentence pauses; tightest in the hook | user | `stammer_scan.py`, `gap_scan.py` |
 | S4 | No restart fragments at piece edges ("an–", "th–", "and it's why we, like,") | C05 v2, C07 | `edge_scan.py`; CTC (`ctc.py`) decides between candidates |
 | S5 | Transcript diffs in QC are checked with CTC before they are called errors ("rules" vs "jewels") | C07/C08 QC | `ctc.py` loss gap > ~4 nats is decisive |
-| S6 | No music ⚙; only the two whoosh takes (`whoosh-clean`, `whoosh-jump`); nothing else on the sfx track | user | R-music; `audit_audio.py` |
+| S6 | No music ⚙; every sound on the sfx track is an Earshot take from `assets/sfx` (listed in its `sfx_manifest.json`) | user; Earshot 2026-12-08 | R-music; `audit_audio.py` |
 | S7 | −14 LUFS integrated, true peak ≤ −1 dBTP | brief | qc_report loudness |
 | S8 | Plain hard cuts only, with no transitions ⚙ | user, C01/C03 | R-trans |
 | S9 | Scale changes alternate 100/115/130 along a chain, with no same-scale jump cuts; 130 % never under a band | C05–C08 | `scale_jump_scan.py` |
@@ -125,6 +125,9 @@ A rule that the user states in a message goes in this table the same turn, with 
 | G13 | Full-frame graphics never touch the captions: nothing in a cutaway below ~1100 px (the camera push adds ~7 %); put chips under the heading, not under the diagram | user 2026-12-04, C08 v3 hub ("captions collide with the motion graphics") | `cutaway_caption_scan.py props.json VIDEO short.json` → 0 runs (real hits 0.31–0.41, caption-glow noise ≤ 0.03) |
 | G11 | Lucide icons only; display type white; never text-only graphics | user | code read |
 | G12 | Band geometry is sized to the 200-px band (worst-case rotation and exit motion included) | C06/C07 stills | stills |
+| G14 | Every graphic depicts the sentence being spoken, drawn on at its key word; colours complement the background theme (blueprint: white line + safety orange #FF7A1A, blue knockout halos); legibility comes from halos, not opaque backings (see G16). Applies to faceless VO films too | user 2026-12-07 ("the foreground motion graphics are not related to what is spoken nor have complementary colors") | one still per sentence: the drawing names what the caption says |
+| G15 | Every vertical film ends on the end screen: @therollupco + 3 recap numbers + THE ROLLUP, Clav Pump layout (VO end + 0.4 s, 2.5 s hold), restyled to the film's theme, captions off, whoosh on it | user 2026-12-07 ("Do not forget to add the end screen") | last-frame still; duration = VO end + 2.9 s |
+| G16 | Foreground never covers an animated background and never points at it: no opaque panels, NO callout circles/rings/spotlights around background items. Split the frame (background subject whole in the upper half; detail on a lightly faded lower area, haloed labels). Both layers run on ONE drive clock: each sentence start kicks the background mechanism (snap, ease, settle) and every foreground oscillator reads the same clock, so they move on the same frame; cap kicks under half the tooth pitch | user 2026-12-07 ("motion graphics cover the beautiful background"; "That animated circle that focuses the items in the background is a no no"; "There should be animations that work together in the background and foreground") | stills: subject fully visible, no ring; frame strip across a sentence change shows bg + fg moving together; clock-check.mjs peak deg/frame < half pitch |
 
 ### Process and delivery
 | # | Rule | Origin | Check |
@@ -137,6 +140,7 @@ A rule that the user states in a message goes in this table the same turn, with 
 | P6 | Re-run `mix.py` after any re-plan that moves a cutaway edge (whooshes follow them) | C06–C08 snap | audit_audio hit times |
 | P7 | Keep all files and deps in the project folder; use the GPU; never modify imported skills or kits (`rollup-cold-intro-remotion/SKILL.md` above all) | user | — |
 | P8 | When a user rule arrives, apply it to every short in the series, not just the one named, and retrofit the delivered ones | 4 s cap, centring | rules_check over all short dirs |
+| P9 | Never delete previous versions (date folder or archives) unless the user explicitly instructs that specific deletion; a past "get rid of old ones" or approval of a new version is not permission. New versions sit beside the old ones | user 2026-12-07 ("You shall never delete previous versions unless instructed to"), after Altman v1/v2 were removed unasked and restored | `ls` the date folder before/after every delivery: only additions |
 
 **Cut density (S11):** C07 went from 34 picture cuts to 25 (18 visible) by closing six silent gaps (0.06–0.56 s, −27 to
 −42 dB) and dropping a 0.46 s fragment ("on Celestia") that sat between two stammer cuts. `plan.py` now builds one
@@ -610,22 +614,27 @@ first answer pieces, before the first band graphic.
   * Two-pass `loudnorm` I=−14, TP=−1.5, linear. The result measures about −14.0 LUFS and −1.4 to
     −1.5 dBTP.
 
-## 7b. Whooshes: two takes only
+## 7b. Sound effects: Earshot takes
 
-User rule (after C01 v5): **"Only use these two kinds of whooshes"**, `whoosh-clean.wav` (0.443 s, peak 0.100 s) and
-`whoosh-jump.wav` (0.321 s, peak 0.115 s) from the reference project's `public/sfx` folder.
-They are byte-identical to the faceless-vertical copies. Copy both, plus `whoosh_timing.json`, into `<work>/<clip>/sfx/`.
+User rule (2026-12-08): **every sound effect is generated offline with Earshot**, and the old two-whoosh limit is
+lifted. The skill ships the takes in `assets/sfx/` (48 kHz stereo, made by `scripts/earshot_sfx.py make assets/sfx
+--set shorts`): `whoosh-clean`, `whoosh-jump`, `whoosh_a`, `whoosh_b`, `swoosh_in` (whooshes) and `tick_glass`,
+`click`, `pop` (accents). `sfx_manifest.json` holds each recipe (design id + seed) and SHA-256; `sfx_timing.json`
+holds each take's peak time. Copy the folder into `<work>/<clip>/sfx/` and set `"timing": "sfx/sfx_timing.json"`.
+The old myinstants whooshes are kept outside the skill (a dated `_sfx-replaced-2026-12-08/` folder beside the tools).
 
 * **Where.** Set by `sfx.events`. Currently `["cutaway_in", "transition"]`: one hit on each cutaway's first frame and
-  one at the transition midpoint. Never on band graphics. C01 v6 and C03 have 5 each.
+  one at the transition midpoint. Never on band graphics. About 5 per short.
+* **Which.** Pools list whoosh takes for `enter` / `exit` / `cut`; with 4-5 takes in the pools the variety guards
+  (no repeat in a short list, at least 6 different takes when there are that many) apply again. Accents
+  (`tick_glass` for a number landing, `click` for a UI moment) go only where something lands on screen, at most 2-3.
 * **When.** The take's measured **peak lands one frame after** the picture event.
-* **Which.** Every pool lists only the two takes, so they alternate (never the same twice in a row). `max_uses` is
-  4. `plan.py`'s variety guards (no repeat in a short list, at least 6 different takes) are capped at the number of
-  takes in the pools, so a two-take library passes.
 * **How loud.** Gains are enter 0.34, exit 0.28, cut 0.32. `mix.py` then pulls any hit down until its loudest
   100 ms sits **≥ 6 dB under the voice** in the ±0.3 s around it.
+* **Proof.** `audit_audio.py` fails any planned key that is not in the manifest; `earshot_sfx.py verify <dir>`
+  re-renders every take and compares SHA-256.
 * The sfx track is summed before the two-pass loudnorm.
-* History: C01 v4-v5 rotated 12 takes from `rollup-faceless-vertical/assets/sfx`; replaced in v6.
+* History: C01 v4-v5 rotated 12 myinstants takes; C01 v6-C08 used two myinstants whooshes; Earshot from 2026-12-08.
 
 ## 8. Encode
 

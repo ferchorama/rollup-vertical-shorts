@@ -22,7 +22,8 @@ import numpy as np
 cfg_path = Path(sys.argv[1]).resolve()
 C = json.loads(cfg_path.read_text(encoding="utf-8"))
 HERE = cfg_path.parent
-sys.path[:0] = [C["remokit_dir"], C["kit_dir"]]
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import siblings  # noqa: E402
+KIT = siblings.use(C, HERE, "remokit_dir", "kit_dir")
 import remokit  # noqa: E402  (cold-intro Remotion edition: Layout + scrim maths)
 
 FPS, W, H = C["fps"], C["width"], C["height"]
@@ -396,7 +397,7 @@ for t in C["tags"]:
     tags.append(dict(kind="clip", i=900 + len(tags), from_=f0, frames=f1 - f0, side="left", index=C["colour_index"]["guest"],
                      tag=dict(name=t["name"], role=t["role"]), tagOffsetY=C["safe"]["tag_offset_y"], words=[], pages=[]))
 
-# ------------------------------------------------------------------ 6b. whooshes (real recordings, rollup-faceless-vertical/assets/sfx)
+# ------------------------------------------------------------------ 6b. whooshes (Earshot takes, assets/sfx; user 2026-12-08)
 # one on every scene change: each full-frame cutaway's wipe in and wipe out, each transition, each speaker-change hard cut.
 # The take's measured PEAK lands one frame after the picture event (light before sound). Takes rotate: least-used first,
 # never more than max_uses, never the same take twice in a row.

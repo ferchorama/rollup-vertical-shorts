@@ -1,0 +1,34 @@
+{
+ "whoosh-clean": {
+  "peak_t": 0.029,
+  "dur": 0.606
+ },
+ "whoosh-jump": {
+  "peak_t": 0.041,
+  "dur": 0.239
+ },
+ "whoosh_a": {
+  "peak_t": 0.26,
+  "dur": 0.375
+ },
+ "whoosh_b": {
+  "peak_t": 0.284,
+  "dur": 0.397
+ },
+ "swoosh_in": {
+  "peak_t": 0.145,
+  "dur": 0.416
+ },
+ "tick_glass": {
+  "peak_t": 0.002,
+  "dur": 0.704
+ },
+ "click": {
+  "peak_t": 0.078,
+  "dur": 0.362
+ },
+ "pop": {
+  "peak_t": 0.011,
+  "dur": 0.265
+ }
+}

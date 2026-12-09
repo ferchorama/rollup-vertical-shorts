@@ -3,7 +3,8 @@
 import json, subprocess, sys, time
 from pathlib import Path
 cfg = Path(sys.argv[1]).resolve(); C = json.loads(cfg.read_text(encoding="utf-8")); HERE = cfg.parent
-sys.path[:0] = [C["kit_dir"]]
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import siblings
+siblings.use(C, HERE, "kit_dir")
 import upscale  # the kit's Real-ESRGAN path, unchanged
 plan = json.loads((HERE / "plan.json").read_text(encoding="utf-8"))
 only = set(int(x) for x in sys.argv[3].split(",")) if len(sys.argv) > 3 else None

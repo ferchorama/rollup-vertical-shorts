@@ -1,0 +1,4 @@
+# optional, `setup --gpu`: word alignment (align.py, caption_words.py, ctc.py) and the Real-ESRGAN plates
+# (plates.py via rollup-cold-intro/upscale.py). setup picks CUDA wheels when nvidia-smi exists, else CPU.
+torch>=2.1
+torchaudio>=2.1
