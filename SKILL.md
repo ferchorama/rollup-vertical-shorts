@@ -9,6 +9,23 @@ The first build was Mustafa Al-Bassam (Celestia), clip C01 "bug bounty", Dec 202
 comes from a mistake made or caught on that clip. The working project is in
 `<work>`, the per-clip working folder of the project being built, this skill holds clean copies of its tools.
 
+## Where your files go
+
+Never inside this skill's folder. Pick the project folder in this order:
+1. **A folder the user names** for this job: use it.
+2. **Otherwise `vertical_root`** in `~/.rollup-local.json`, the one per-machine settings file every Rollup
+   skill reads (also `ROLLUP_VERTICAL_ROOT` as an environment variable).
+3. **Still unknown:** ask the user once where vertical films should live, then save the answer so no
+   later session asks again:
+   `python -c "import json,os,sys;p=os.path.expanduser('~/.rollup-local.json');d=json.load(open(p)) if os.path.exists(p) else {};d['vertical_root']=sys.argv[1];json.dump(d,open(p,'w'),indent=2)" "<their folder>"`
+
+Inside it, one dated folder per job: `<vertical root>/<date>/<Episode> shorts/` is `<work>`, with one
+sub-folder per clip (`c01/`, `c02/`…, each holding its `tools/` copy and `short.json`) and the shared
+`remotion/`. Finals go at the date root, `<vertical root>/<date>/`, named by the clip and a version
+that only goes up; never into `vertical/work/`.
+Venvs, model caches and toolchains go in the project folder too, never in the skill or the user profile.
+Say the folder you used in your reply.
+
 ## 0. Non-negotiables (from the brief and user feedback)
 
 * **The video file is the source of truth.** Use the `.srt` and the clip `.md` only as leads. On
