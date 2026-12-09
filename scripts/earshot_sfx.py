@@ -15,7 +15,7 @@ sfx_timing.json ({name: {peak_t, dur}}: where each sound's loudest moment is, fo
 --match-dir: scale each new file to the sample peak of the same-named file it replaces, so mix volumes tuned on the
 old file stay valid. --peak-dbfs: scale every file to that sample peak instead.
 
-Earshot is found at $EARSHOT_BIN, else "earshot" in <skill>/.rollup-local.json (machine-local, never committed), else
+Earshot is found at $EARSHOT_BIN, else "earshot" in <skill>/.rollup-local.json or ~/.rollup-local.json (machine-local), else
 `earshot` on PATH, else next to this Python (the setup venv). setup.ps1 / setup.sh install it. It runs with EARSHOT_OFFLINE=1 and
 HF_HUB_DISABLE_TELEMETRY=1: nothing is downloaded and nothing is reported.
 """
@@ -82,11 +82,13 @@ LICENCE = "Generated with Earshot (procedural synthesis, no third-party recordin
 
 
 def earshot_bin():
-    local = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".rollup-local.json")
-    try: cfg = json.load(open(local, encoding="utf-8")).get("earshot")
-    except FileNotFoundError: cfg = None
+    cfg = []  # "earshot" in <skill>/.rollup-local.json, then in ~/.rollup-local.json (both machine-local)
+    for local in (os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".rollup-local.json"),
+                  os.path.join(os.path.expanduser("~"), ".rollup-local.json")):
+        try: cfg.append(json.load(open(local, encoding="utf-8")).get("earshot"))
+        except (FileNotFoundError, ValueError): pass
     venv = [os.path.join(os.path.dirname(sys.executable), n) for n in ("earshot", "earshot.exe")]
-    for c in (os.environ.get("EARSHOT_BIN"), cfg, shutil.which("earshot"), *venv):
+    for c in (os.environ.get("EARSHOT_BIN"), *cfg, shutil.which("earshot"), *venv):
         if c and os.path.exists(c): return c
     sys.exit("earshot not found: set EARSHOT_BIN, add \"earshot\" to .rollup-local.json, or run this skill's setup (installs it from github.com/Leonxlnx/earshot)")
 
