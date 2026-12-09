@@ -157,6 +157,16 @@ jumps, which `scale_jump_scan.py` caught.
 
 ## 1. Pipeline (each step is a tool in `scripts/`)
 
+**Setup on any computer.** From the folder you work in, run `setup.ps1` (Windows) or
+`bash setup.sh` (macOS, Linux, Git Bash); add `-Gpu` / `--gpu` for torch (word alignment and
+Real-ESRGAN plates). It builds `.venv` in that folder from `requirements.txt` (Earshot is
+installed from GitHub at the commit the shipped takes were made with), clones the sibling
+skills `rollup-cold-intro` and `rollup-cold-intro-remotion` next to this one if they are
+missing, records where your skills live in `~/.rollup-local.json`, and runs
+`scripts/doctor.py`. `scripts/siblings.py` finds the sibling skills from anywhere, including
+copies of `scripts/` inside a project; `kit_dir` / `remokit_dir` in `short.json` are optional
+overrides. Nothing in the skill names a path on any particular computer.
+
 Copy `scripts/` to `<work>/c01/tools/` and `remotion/` to `<work>/remotion/`, then copy
 `examples/short.json` and fill it in.
 
